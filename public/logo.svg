@@ -5,8 +5,7 @@
       <stop offset="100%" stop-color="#003B5C"/>
     </linearGradient>
   </defs>
-  <rect width='980' height='220' rx='18' fill='#F5F7FA'/>
-  <rect x='22' y='22' width='176' height='176' rx='20' fill='#eef2f6'/>
+  <!-- Symbol -->
   <g transform="translate(34, 34)">
     <polygon points="76 14 231 70.5 231 185.5 76 242 -79 185.5 -79 70.5" fill="url(#bg2)"/>
     <polygon points="76 27 220 80 220 176 76 229 -68 176 -68 80" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="2"/>
@@ -30,5 +29,6 @@
     <path d='M 136.75 52.5 A 32.5 32.5 0 0 1 136.75 127.5' stroke='#FFD447' stroke-width='4.375' stroke-linecap='round' fill='none' opacity='0.75'/>
     <path d='M 136.75 33.75 A 46.25 46.25 0 0 1 136.75 146.25' stroke='#FFD447' stroke-width='3.75' stroke-linecap='round' fill='none' opacity='0.55'/>
   </g>
+  <!-- Text -->
   <text x='222' y='118' font-family='Inter, Roboto, Arial, sans-serif' font-weight='700' font-size='38' fill='#003B5C'>Tarcad Energy Services</text>
 </svg>
