@@ -8,44 +8,44 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Tarcad Energy Dark Industrial Theme */
-    --background: 240 2% 18%;
-    --foreground: 210 33% 98%;
+    /* Tarcad Energy Dark Industrial Theme - Enhanced Contrast */
+    --background: 240 2% 12%;
+    --foreground: 0 0% 98%;
 
-    --card: 199 100% 12%;
-    --card-foreground: 210 33% 98%;
+    --card: 199 100% 10%;
+    --card-foreground: 0 0% 98%;
 
-    --popover: 199 100% 12%;
-    --popover-foreground: 210 33% 98%;
+    --popover: 199 100% 10%;
+    --popover-foreground: 0 0% 98%;
 
-    --primary: 199 100% 18%;
-    --primary-foreground: 210 33% 98%;
+    --primary: 199 100% 22%;
+    --primary-foreground: 0 0% 98%;
 
-    --secondary: 240 2% 18%;
-    --secondary-foreground: 210 33% 98%;
+    --secondary: 240 2% 20%;
+    --secondary-foreground: 0 0% 98%;
 
-    --muted: 199 100% 12%;
-    --muted-foreground: 210 20% 70%;
+    --muted: 199 100% 10%;
+    --muted-foreground: 0 0% 78%;
 
-    --accent: 47 100% 64%;
-    --accent-foreground: 240 2% 18%;
+    --accent: 47 100% 58%;
+    --accent-foreground: 240 2% 12%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 33% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 199 50% 25%;
-    --input: 199 50% 25%;
-    --ring: 47 100% 64%;
+    --border: 199 40% 28%;
+    --input: 199 40% 28%;
+    --ring: 47 100% 58%;
 
     --radius: 0.5rem;
 
     /* Custom Tarcad tokens */
-    --energy-blue: 199 100% 18%;
-    --energy-blue-light: 199 100% 28%;
-    --energy-blue-dark: 199 100% 12%;
-    --highvis-yellow: 47 100% 64%;
-    --graphite: 240 2% 18%;
-    --whitesmoke: 210 33% 98%;
+    --energy-blue: 199 100% 22%;
+    --energy-blue-light: 199 100% 32%;
+    --energy-blue-dark: 199 100% 10%;
+    --highvis-yellow: 47 100% 58%;
+    --graphite: 240 2% 12%;
+    --whitesmoke: 0 0% 98%;
 
     /* Gradients */
     --gradient-hero: linear-gradient(135deg, hsl(199 100% 12%) 0%, hsl(240 2% 18%) 100%);
@@ -82,15 +82,15 @@ All colors MUST be HSL.
 
 @layer components {
   .btn-hero {
-    @apply bg-accent text-accent-foreground hover:opacity-90 transition-all duration-300 hover:shadow-[0_0_20px_hsl(var(--highvis-yellow)/0.4)];
+    @apply bg-accent text-accent-foreground font-semibold hover:bg-accent/90 hover:scale-105 transition-all duration-300 hover:shadow-[0_8px_24px_hsl(var(--accent)/0.4)];
   }
 
   .btn-secondary {
-    @apply bg-transparent border-2 border-accent text-accent hover:bg-accent hover:text-accent-foreground transition-all duration-300;
+    @apply bg-transparent border-2 border-accent text-accent font-semibold hover:bg-accent hover:text-accent-foreground hover:scale-105 transition-all duration-300 hover:shadow-[0_8px_24px_hsl(var(--accent)/0.3)];
   }
 
   .card-industrial {
-    @apply bg-white/[0.06] border border-white/[0.12] rounded-2xl p-6 md:p-7 transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_20px_hsl(var(--accent)/0.1)];
+    @apply bg-white/[0.06] border border-white/[0.14] rounded-2xl p-6 md:p-7 transition-all duration-300 hover:border-accent/60 hover:shadow-[0_8px_32px_hsl(var(--accent)/0.15)] hover:-translate-y-1;
   }
 
   .card-heading {
@@ -98,11 +98,11 @@ All colors MUST be HSL.
   }
 
   .card-body {
-    @apply text-[15px] md:text-base text-foreground/80 leading-relaxed;
+    @apply text-[15px] md:text-base text-muted-foreground leading-relaxed;
   }
 
   .card-link {
-    @apply inline-flex items-center gap-1 text-accent font-medium text-[15px] transition-all duration-200 hover:underline hover:gap-2;
+    @apply inline-flex items-center gap-1 text-accent font-medium text-[15px] transition-all duration-200 hover:text-accent/80 hover:underline hover:gap-2 active:text-accent/70;
   }
 
   .gradient-text {
