@@ -1,18 +1,14 @@
 import ServiceCard from "@/components/ServiceCard";
 import SEO from "@/components/SEO";
-import { Drill, Compass, Activity, Wrench, Gauge, Database } from "lucide-react";
+import { Factory, Compass, Activity, Wrench, Gauge, Database } from "lucide-react";
 import servicesHero from "@/assets/services-hero.jpg";
-import serviceDrilling from "@/assets/service-drilling.jpg";
-import serviceMwd from "@/assets/service-mwd.jpg";
-import serviceMpd from "@/assets/service-mpd.jpg";
 
 const Services = () => {
   const services = [
     {
       title: "Contract Drilling",
       description: "Full-service drilling operations with experienced crews, modern rigs, and proven processes for on-time, on-budget well delivery.",
-      icon: Drill,
-      image: serviceDrilling,
+      icon: Factory,
       features: [
         "Land and offshore rig capabilities",
         "Vertical, directional, and horizontal drilling",
@@ -24,7 +20,6 @@ const Services = () => {
       title: "Directional Drilling & MWD/LWD",
       description: "Precision wellbore placement using advanced measurement-while-drilling and logging-while-drilling technology.",
       icon: Compass,
-      image: serviceMwd,
       features: [
         "Real-time directional control",
         "High-accuracy formation evaluation",
@@ -36,7 +31,6 @@ const Services = () => {
       title: "Managed Pressure Drilling (MPD)",
       description: "Advanced well control techniques for narrow drilling windows and challenging pressure environments.",
       icon: Gauge,
-      image: serviceMpd,
       features: [
         "Automated pressure management systems",
         "Narrow mud weight window operations",
@@ -123,7 +117,6 @@ const Services = () => {
                 description={service.description}
                 icon={service.icon}
                 features={service.features}
-                image={service.image}
               />
             ))}
           </div>
