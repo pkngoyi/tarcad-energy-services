@@ -1,5 +1,9 @@
 import { Shield, Users, Leaf, TrendingUp, BookOpen, FileCheck } from "lucide-react";
 import SEO from "@/components/SEO";
+import esgSafety from "@/assets/esg-safety.jpg";
+import esgEnvironment from "@/assets/esg-environment.jpg";
+import esgSocial from "@/assets/esg-social.jpg";
+import esgIntegrity from "@/assets/esg-integrity.jpg";
 
 const SafetyESG = () => {
   return (
@@ -26,29 +30,56 @@ const SafetyESG = () => {
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            <div className="card-industrial p-8 text-center">
-              <Shield className="h-16 w-16 text-accent mx-auto mb-4" />
-              <h3 className="font-heading text-2xl font-bold mb-4">Safety</h3>
-              <p className="text-muted-foreground">
-                Zero incidents is our standard. Rigorous protocols, continuous training, 
-                and a culture where everyone has stop-work authority.
-              </p>
+            <div className="card-industrial overflow-hidden">
+              <div className="relative h-64 overflow-hidden">
+                <img
+                  src={esgSafety}
+                  alt="Safety workers in high-visibility gear reviewing protocols at industrial worksite"
+                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                />
+              </div>
+              <div className="p-8 text-center">
+                <Shield className="h-16 w-16 text-accent mx-auto mb-4" />
+                <h3 className="font-heading text-2xl font-bold mb-4">Safety</h3>
+                <p className="text-muted-foreground">
+                  Zero incidents is our standard. Rigorous protocols, continuous training, 
+                  and a culture where everyone has stop-work authority.
+                </p>
+              </div>
             </div>
-            <div className="card-industrial p-8 text-center">
-              <Leaf className="h-16 w-16 text-accent mx-auto mb-4" />
-              <h3 className="font-heading text-2xl font-bold mb-4">Environment</h3>
-              <p className="text-muted-foreground">
-                Minimizing emissions, managing waste responsibly, and protecting ecosystems 
-                around every drilling site.
-              </p>
+            <div className="card-industrial overflow-hidden">
+              <div className="relative h-64 overflow-hidden">
+                <img
+                  src={esgEnvironment}
+                  alt="Environmental monitoring at drilling site with green vegetation and emissions sensors"
+                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                />
+              </div>
+              <div className="p-8 text-center">
+                <Leaf className="h-16 w-16 text-accent mx-auto mb-4" />
+                <h3 className="font-heading text-2xl font-bold mb-4">Environment</h3>
+                <p className="text-muted-foreground">
+                  Minimizing emissions, managing waste responsibly, and protecting ecosystems 
+                  around every drilling site.
+                </p>
+              </div>
             </div>
-            <div className="card-industrial p-8 text-center">
-              <Users className="h-16 w-16 text-accent mx-auto mb-4" />
-              <h3 className="font-heading text-2xl font-bold mb-4">Social</h3>
-              <p className="text-muted-foreground">
-                Respecting communities, developing local talent, and maintaining transparent 
-                stakeholder relationships.
-              </p>
+            <div className="card-industrial overflow-hidden">
+              <div className="relative h-64 overflow-hidden">
+                <img
+                  src={esgSocial}
+                  alt="Diverse team in workforce training session learning technical procedures together"
+                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                />
+              </div>
+              <div className="p-8 text-center">
+                <Users className="h-16 w-16 text-accent mx-auto mb-4" />
+                <h3 className="font-heading text-2xl font-bold mb-4">Social</h3>
+                <p className="text-muted-foreground">
+                  Respecting communities, developing local talent, and maintaining transparent 
+                  stakeholder relationships.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -195,6 +226,38 @@ const SafetyESG = () => {
                 Building diverse teams brings varied perspectives and better decision-making. We're 
                 committed to creating inclusive work environments where all employees can thrive.
               </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Integrity & Trust */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <div className="card-industrial overflow-hidden">
+              <div className="relative h-96 overflow-hidden">
+                <img
+                  src={esgIntegrity}
+                  alt="Diverse team of drilling engineers conducting collaborative equipment inspection at rig site"
+                  className="w-full h-full object-cover"
+                />
+                <div 
+                  className="absolute inset-0"
+                  style={{
+                    background: 'linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0) 100%)'
+                  }}
+                />
+                <div className="absolute bottom-0 left-0 right-0 p-8 text-center">
+                  <h2 className="font-heading text-3xl md:text-4xl font-bold mb-4 text-white drop-shadow-lg">
+                    Built on Integrity & Trust
+                  </h2>
+                  <p className="text-lg text-white/95 max-w-3xl mx-auto drop-shadow-md">
+                    Every operation, every partnership, every decision reflects our commitment to 
+                    doing what's right — for our people, our partners, and the planet.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
