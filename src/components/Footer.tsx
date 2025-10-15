@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Mail, MapPin, Linkedin } from "lucide-react";
-import logoImage from "@/assets/logo-light.svg";
+
 
 const Footer = () => {
   return (
@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Company Info */}
           <div>
-            <img src={logoImage} alt="Tarcad Energy Services" className="h-8 w-auto mb-4 px-4" />
+            <img src="/logo-light.svg" alt="Tarcad Energy Services" className="h-8 w-auto mb-4 px-4" />
             <p className="text-muted-foreground text-sm">
               Tarcad Energy Services is a Canadian-based drilling technology company delivering advanced, automated, and data-driven drilling solutions worldwide.
             </p>
