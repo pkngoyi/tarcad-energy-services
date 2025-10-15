@@ -24,7 +24,7 @@ const HeroVideo = ({ title, subtitle, showCTA = true }: HeroVideoProps) => {
       <div className="absolute inset-0 z-0">
         <img
           src={heroImage}
-          alt="Tarcad drilling rig"
+          alt="Aerial view of modern drilling rig at sunrise with advanced automation technology"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/40 to-background"></div>

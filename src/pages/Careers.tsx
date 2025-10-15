@@ -1,4 +1,5 @@
 import { Users, TrendingUp, Award, MapPin } from "lucide-react";
+import SEO from "@/components/SEO";
 
 const Careers = () => {
   const roles = [
@@ -36,6 +37,11 @@ const Careers = () => {
 
   return (
     <div className="min-h-screen pt-24">
+      <SEO 
+        title="Careers"
+        description="Join Tarcad Energy Services. Careers in drilling operations, directional drilling, HSE, field services, data analytics, and drilling automation."
+        keywords="drilling careers, oil and gas jobs, directional drilling jobs, HSE careers, drilling technology jobs, Calgary energy jobs, field operations careers"
+      />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">
         <div className="container mx-auto px-4">

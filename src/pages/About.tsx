@@ -1,8 +1,14 @@
 import { Globe, Target, Users } from "lucide-react";
+import SEO from "@/components/SEO";
 
 const About = () => {
   return (
     <div className="min-h-screen pt-24">
+      <SEO 
+        title="About Us"
+        description="Global drilling technology company headquartered in Calgary, delivering precision well construction worldwide through direct operations and strategic partnerships."
+        keywords="drilling company, Calgary energy services, global drilling operations, oil and gas technology, drilling partnerships"
+      />
       {/* Hero Section */}
       <section className="py-20 bg-gradient-hero">
         <div className="container mx-auto px-4">

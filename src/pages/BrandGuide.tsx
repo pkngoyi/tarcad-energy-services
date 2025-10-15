@@ -1,4 +1,5 @@
 import logoImage from "@/assets/logo.svg";
+import SEO from "@/components/SEO";
 
 const BrandGuide = () => {
   const colors = [
@@ -10,6 +11,11 @@ const BrandGuide = () => {
 
   return (
     <div className="min-h-screen pt-24">
+      <SEO 
+        title="Brand Guidelines"
+        description="Visual identity standards, logo usage, color palette, and typography guidelines for Tarcad Energy Services brand."
+        keywords="Tarcad brand, brand guidelines, visual identity, logo usage, color palette, typography"
+      />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">
         <div className="container mx-auto px-4">
@@ -28,7 +34,7 @@ const BrandGuide = () => {
           <h2 className="font-heading text-4xl font-bold text-center mb-12">Logo Usage</h2>
           <div className="max-w-4xl mx-auto">
             <div className="card-industrial p-12 text-center mb-8">
-              <img src={logoImage} alt="Tarcad Energy Logo" className="h-32 w-auto mx-auto mb-6" />
+              <img src={logoImage} alt="Tarcad Energy Services" className="h-32 w-auto mx-auto mb-6" />
               <p className="text-muted-foreground">
                 The Tarcad logo features a hexagonal mark with a stylized drill spiral, 
                 representing precision, technology, and energy.

@@ -1,11 +1,17 @@
 import HeroVideo from "@/components/HeroVideo";
 import KPICard from "@/components/KPICard";
+import SEO from "@/components/SEO";
 import { TrendingDown, TrendingUp, Shield } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const Home = () => {
   return (
     <div>
+      <SEO 
+        title="Home"
+        description="Advanced drilling services powered by automation, analytics, and HSE — delivering faster wells with lower risk. Oil & gas and geothermal."
+        keywords="drilling services, oil and gas, geothermal energy, automation, directional drilling, MWD, LWD, drilling technology"
+      />
       <HeroVideo
         title="Delivering Precision, Power, and Performance in Every Well"
         subtitle="Advanced drilling for oil & gas — and transition-ready capabilities for geothermal energy"

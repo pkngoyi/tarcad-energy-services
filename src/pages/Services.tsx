@@ -1,4 +1,5 @@
 import ServiceCard from "@/components/ServiceCard";
+import SEO from "@/components/SEO";
 import { Drill, Compass, Activity, Wrench, Gauge, Database } from "lucide-react";
 
 const Services = () => {
@@ -73,6 +74,11 @@ const Services = () => {
 
   return (
     <div className="min-h-screen pt-24">
+      <SEO 
+        title="Services"
+        description="Comprehensive drilling services including contract drilling, directional drilling, MWD/LWD, managed pressure drilling, rig automation, and real-time data analytics."
+        keywords="contract drilling, directional drilling, MWD, LWD, managed pressure drilling, MPD, rig automation, drilling data analytics"
+      />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">
         <div className="container mx-auto px-4">

@@ -1,8 +1,14 @@
 import { Shield, Users, Leaf, TrendingUp, BookOpen, FileCheck } from "lucide-react";
+import SEO from "@/components/SEO";
 
 const SafetyESG = () => {
   return (
     <div className="min-h-screen pt-24">
+      <SEO 
+        title="Safety & ESG"
+        description="HSE management, competency development, environmental stewardship, and transparent ESG reporting built into every drilling operation."
+        keywords="HSE management, drilling safety, environmental stewardship, ESG reporting, emissions management, safety culture, competency training"
+      />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">
         <div className="container mx-auto px-4">

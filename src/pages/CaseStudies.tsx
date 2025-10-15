@@ -1,4 +1,5 @@
 import { TrendingUp, Gauge, Target, Activity } from "lucide-react";
+import SEO from "@/components/SEO";
 
 const CaseStudies = () => {
   const cases = [
@@ -74,6 +75,11 @@ const CaseStudies = () => {
 
   return (
     <div className="min-h-screen pt-24">
+      <SEO 
+        title="Case Studies"
+        description="Real-world drilling performance results: HPHT optimization, horizontal efficiency gains, MPD success, and rig health improvements."
+        keywords="drilling case studies, HPHT drilling, horizontal drilling, MPD case studies, rig efficiency, drilling performance, oil and gas case studies"
+      />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">
         <div className="container mx-auto px-4">

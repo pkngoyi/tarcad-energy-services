@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
+import SEO from "@/components/SEO";
 
 const Contact = () => {
   const { toast } = useToast();
@@ -41,6 +42,11 @@ const Contact = () => {
 
   return (
     <div className="min-h-screen pt-24">
+      <SEO 
+        title="Contact Us"
+        description="Contact Tarcad Energy Services for drilling projects, partnerships, or inquiries. Calgary headquarters serving oil & gas and geothermal operations worldwide."
+        keywords="contact Tarcad, drilling services contact, Calgary drilling company, oil and gas contact, geothermal drilling inquiry"
+      />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">
         <div className="container mx-auto px-4">

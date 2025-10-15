@@ -1,8 +1,14 @@
 import { Thermometer, TrendingUp, Zap, Target } from "lucide-react";
+import SEO from "@/components/SEO";
 
 const Geothermal = () => {
   return (
     <div className="min-h-screen pt-24">
+      <SEO 
+        title="Geothermal Energy"
+        description="Oil & gas drilling precision applied to geothermal — high-temperature tools, analytics, and safe, cost-efficient well delivery."
+        keywords="geothermal drilling, geothermal energy, EGS, enhanced geothermal systems, high temperature drilling, geothermal wells, renewable energy drilling"
+      />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">
         <div className="container mx-auto px-4">

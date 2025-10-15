@@ -1,8 +1,14 @@
 import { Handshake, Globe2, FileCheck, TrendingUp } from "lucide-react";
+import SEO from "@/components/SEO";
 
 const Partnerships = () => {
   return (
     <div className="min-h-screen pt-24">
+      <SEO 
+        title="Partnerships & Regional Models"
+        description="Flexible collaboration models: direct operations, regional partnerships, and joint ventures for local value creation in drilling services."
+        keywords="drilling partnerships, joint ventures, regional drilling operations, technology partnerships, local content drilling, collaboration models"
+      />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">
         <div className="container mx-auto px-4">

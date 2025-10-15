@@ -1,6 +1,7 @@
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
+import SEO from "@/components/SEO";
 
 const NotFound = () => {
   const location = useLocation();
@@ -11,6 +12,10 @@ const NotFound = () => {
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-gradient-hero">
+      <SEO 
+        title="404 - Page Not Found"
+        description="The page you're looking for doesn't exist or has been moved. Return to Tarcad Energy Services homepage."
+      />
       <div className="text-center px-4">
         <h1 className="mb-4 text-6xl md:text-8xl font-heading font-bold gradient-text">404</h1>
         <p className="mb-4 text-2xl md:text-3xl font-heading font-bold">Page Not Found</p>
