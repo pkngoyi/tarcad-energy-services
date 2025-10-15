@@ -13,7 +13,7 @@ const HeroVideo = ({ title, subtitle, showCTA = true }: HeroVideoProps) => {
   useEffect(() => {
     if (videoRef.current) {
       videoRef.current.play().catch(() => {
-        // Autoplay blocked, use poster image
+        // Autoplay blocked, fallback to poster
       });
     }
   }, []);
@@ -22,12 +22,32 @@ const HeroVideo = ({ title, subtitle, showCTA = true }: HeroVideoProps) => {
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
       {/* Video Background */}
       <div className="absolute inset-0 z-0">
+        <video
+          ref={videoRef}
+          autoPlay
+          muted
+          loop
+          playsInline
+          poster={heroImage}
+          className="w-full h-full object-cover motion-reduce:hidden"
+          style={{ objectPosition: '50% 35%' }}
+        >
+          <source src="/hero.mp4" type="video/mp4" />
+        </video>
+        {/* Fallback image for prefers-reduced-motion */}
         <img
           src={heroImage}
           alt="Aerial view of modern drilling rig at sunrise with advanced automation technology"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover hidden motion-reduce:block"
+          style={{ objectPosition: '50% 35%' }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/40 to-background"></div>
+        {/* Dark overlay gradient */}
+        <div 
+          className="absolute inset-0" 
+          style={{
+            background: 'linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.35) 50%, rgba(0,0,0,0.75) 100%)'
+          }}
+        ></div>
       </div>
 
       {/* Content */}
