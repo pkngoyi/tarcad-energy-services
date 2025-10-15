@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoImage from "@/assets/logo.svg";
+import logoImage from "@/assets/logo-color.svg";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -39,11 +39,8 @@ const Header = () => {
         isScrolled ? "py-3" : "py-4"
       }`}>
         <div className="flex items-center justify-between">
-          <Link to="/" className="flex items-center space-x-3">
-            <img src={logoImage} alt="Tarcad Energy Services" className="h-12 w-auto" />
-            <span className="font-heading font-bold text-lg whitespace-nowrap">
-              Tarcad Energy Services
-            </span>
+          <Link to="/" className="flex items-center px-4">
+            <img src={logoImage} alt="Tarcad Energy Services" className="h-8 w-auto" />
           </Link>
 
           {/* Desktop Navigation */}
