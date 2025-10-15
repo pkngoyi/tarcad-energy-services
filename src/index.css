@@ -87,7 +87,19 @@ All colors MUST be HSL.
   }
 
   .card-industrial {
-    @apply bg-card border border-border/50 rounded-lg transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_20px_hsl(var(--accent)/0.1)];
+    @apply bg-white/[0.06] border border-white/[0.12] rounded-2xl p-6 md:p-7 transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_20px_hsl(var(--accent)/0.1)];
+  }
+
+  .card-heading {
+    @apply text-[20px] font-semibold text-foreground mb-3;
+  }
+
+  .card-body {
+    @apply text-[15px] md:text-base text-foreground/80 leading-relaxed;
+  }
+
+  .card-link {
+    @apply inline-flex items-center gap-1 text-accent font-medium text-[15px] transition-all duration-200 hover:underline hover:gap-2;
   }
 
   .gradient-text {
