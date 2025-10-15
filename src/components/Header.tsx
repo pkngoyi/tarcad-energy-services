@@ -7,6 +7,7 @@ import logoImage from "@/assets/logo-color.svg";
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isVisible, setIsVisible] = useState(false);
   const location = useLocation();
 
   useEffect(() => {
@@ -14,9 +15,17 @@ const Header = () => {
       setIsScrolled(window.scrollY > 20);
     };
 
+    // Show header after intro video duration (4-6s) or immediately if not on home page
+    const timer = setTimeout(() => {
+      setIsVisible(true);
+    }, location.pathname === '/' ? 4500 : 0);
+
     window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      clearTimeout(timer);
+    };
+  }, [location.pathname]);
 
   const navigation = [
     { name: "Home", path: "/" },
@@ -32,9 +41,9 @@ const Header = () => {
   ];
 
   return (
-    <header className={`fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border transition-all duration-300 ${
+    <header className={`fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border transition-all duration-1000 ${
       isScrolled ? "shadow-[0_4px_12px_rgba(255,255,255,0.08)]" : ""
-    }`}>
+    } ${isVisible ? "opacity-100" : "opacity-0"}`}>
       <nav className={`container mx-auto px-4 transition-all duration-300 ${
         isScrolled ? "py-3" : "py-4"
       }`}>
