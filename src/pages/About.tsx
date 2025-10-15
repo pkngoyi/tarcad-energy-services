@@ -1,24 +1,62 @@
 import { Globe, Target, Users } from "lucide-react";
 import SEO from "@/components/SEO";
+import aboutHero from "@/assets/about-hero.jpg";
+import aboutTeam from "@/assets/about-team.jpg";
+import aboutOperations from "@/assets/about-operations.jpg";
 
 const About = () => {
   return (
-    <div className="min-h-screen pt-24">
+    <div className="min-h-screen">
       <SEO 
         title="About Us"
         description="Global drilling technology company headquartered in Calgary, delivering precision well construction worldwide through direct operations and strategic partnerships."
         keywords="drilling company, Calgary energy services, global drilling operations, oil and gas technology, drilling partnerships"
       />
-      {/* Hero Section */}
-      <section className="py-20 bg-gradient-hero">
-        <div className="container mx-auto px-4">
-          <h1 className="font-heading text-5xl md:text-6xl font-bold text-center mb-8 animate-fade-in-up">
+      {/* Hero Banner Section */}
+      <section className="relative h-[70vh] min-h-[500px] flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img
+            src={aboutHero}
+            alt="Modern offshore drilling rig at golden hour with advanced technology"
+            className="w-full h-full object-cover"
+          />
+          <div 
+            className="absolute inset-0"
+            style={{
+              background: 'linear-gradient(to bottom, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0.75) 100%)'
+            }}
+          />
+        </div>
+        <div className="relative z-10 container mx-auto px-6 sm:px-8 text-center">
+          <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-8 text-white drop-shadow-2xl animate-fade-in-up">
             About Tarcad Energy
           </h1>
-          <p className="text-xl text-muted-foreground text-center max-w-4xl mx-auto animate-fade-in">
+          <p className="text-lg sm:text-xl md:text-2xl text-white/95 max-w-4xl mx-auto animate-fade-in drop-shadow-lg">
             A global drilling technology company headquartered in Calgary, delivering precision 
             well construction worldwide through direct operations and strategic partnerships.
           </p>
+        </div>
+      </section>
+
+      {/* Image Showcase Section */}
+      <section className="py-20 sm:py-28 md:py-32">
+        <div className="container mx-auto px-6 sm:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 max-w-6xl mx-auto">
+            <div className="overflow-hidden rounded-2xl shadow-card">
+              <img
+                src={aboutTeam}
+                alt="Diverse drilling engineering team collaborating in modern control room"
+                className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+              />
+            </div>
+            <div className="overflow-hidden rounded-2xl shadow-card">
+              <img
+                src={aboutOperations}
+                alt="Drilling operations with advanced automated equipment on site"
+                className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+              />
+            </div>
+          </div>
         </div>
       </section>
 
