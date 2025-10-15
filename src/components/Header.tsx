@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-
+import logoImage from "@/assets/logo-color.svg";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -40,7 +40,7 @@ const Header = () => {
       }`}>
         <div className="flex items-center justify-between">
           <Link to="/" className="flex items-center px-4">
-            <img src="/logo.svg" alt="Tarcad Energy Services" className="h-8 w-auto" />
+            <img src={logoImage} alt="Tarcad Energy Services" className="h-8 w-auto" />
           </Link>
 
           {/* Desktop Navigation */}
