@@ -79,11 +79,20 @@ All colors MUST be HSL.
 
 @layer components {
   .btn-hero {
-    @apply bg-accent text-accent-foreground hover:opacity-90 transition-all duration-300 hover:shadow-[0_0_20px_hsl(var(--highvis-yellow)/0.4)];
+    @apply bg-accent text-accent-foreground font-bold transition-all duration-300 
+           shadow-[0_4px_14px_hsl(var(--highvis-yellow)/0.4)] 
+           hover:shadow-[0_6px_24px_hsl(var(--highvis-yellow)/0.6)] 
+           hover:scale-105 hover:-translate-y-0.5
+           active:scale-100 active:translate-y-0;
   }
 
   .btn-secondary {
-    @apply bg-transparent border-2 border-accent text-accent hover:bg-accent hover:text-accent-foreground transition-all duration-300;
+    @apply bg-transparent border-2 border-accent text-accent font-semibold
+           hover:bg-accent hover:text-accent-foreground 
+           transition-all duration-300 
+           hover:shadow-[0_4px_16px_hsl(var(--accent)/0.3)]
+           hover:scale-105 hover:-translate-y-0.5
+           active:scale-100 active:translate-y-0;
   }
 
   .card-industrial {

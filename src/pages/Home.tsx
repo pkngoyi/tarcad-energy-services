@@ -105,15 +105,15 @@ const Home = () => {
             <p className="text-xl text-muted-foreground mb-8">
               Let's discuss how our advanced technology can deliver measurable results for your projects.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-5 justify-center">
               <Link to="/contact">
-                <button className="btn-hero px-8 py-4 text-lg font-semibold rounded-lg">
-                  Request a Quote
+                <button className="btn-hero px-10 py-5 text-xl rounded-lg min-w-[220px]">
+                  Contact Us
                 </button>
               </Link>
-              <Link to="/case-studies">
-                <button className="btn-secondary px-8 py-4 text-lg font-semibold rounded-lg">
-                  View Case Studies
+              <Link to="/services">
+                <button className="btn-secondary px-10 py-5 text-xl rounded-lg min-w-[220px]">
+                  Explore Services
                 </button>
               </Link>
             </div>
