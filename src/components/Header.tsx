@@ -35,22 +35,25 @@ const Header = () => {
     <header className={`fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border transition-all duration-300 ${
       isScrolled ? "shadow-[0_4px_12px_rgba(255,255,255,0.08)]" : ""
     }`}>
-      <nav className={`container mx-auto px-4 transition-all duration-300 ${
+      <nav className={`container mx-auto px-6 transition-all duration-300 ${
         isScrolled ? "py-3" : "py-4"
       }`}>
-        <div className="flex items-center justify-between">
-          <Link to="/" className="flex items-center gap-3 px-4">
-            <img src={logoImage} alt="Tarcad Energy Services" className="h-12 w-auto" />
-            <span className="text-xl font-bold text-foreground">Tarcad Energy Services</span>
+        <div className="flex items-center justify-between gap-8">
+          {/* Logo Section */}
+          <Link to="/" className="flex items-center gap-3 flex-shrink-0">
+            <img src={logoImage} alt="Tarcad Energy Services" className="h-10 w-auto" />
+            <span className="hidden xl:block text-lg font-bold text-foreground whitespace-nowrap">
+              Tarcad Energy Services
+            </span>
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-[0.225rem]">
+          {/* Desktop Navigation - Centered */}
+          <div className="hidden lg:flex items-center justify-center flex-1 gap-1">
             {navigation.map((item) => (
               <Link
                 key={item.path}
                 to={item.path}
-                className={`px-3 py-2 rounded-md text-sm font-medium transition-colors relative ${
+                className={`px-3 py-2 rounded-md text-sm font-medium transition-colors relative whitespace-nowrap ${
                   location.pathname === item.path
                     ? "text-highvis-yellow after:absolute after:bottom-1 after:left-3 after:right-3 after:h-0.5 after:bg-highvis-yellow"
                     : "text-foreground hover:text-highvis-yellow"
@@ -61,7 +64,8 @@ const Header = () => {
             ))}
           </div>
 
-          <div className="hidden lg:block">
+          {/* CTA Button */}
+          <div className="hidden lg:flex items-center flex-shrink-0">
             <Link to="/contact">
               <Button className="btn-hero">Request a Quote</Button>
             </Link>
