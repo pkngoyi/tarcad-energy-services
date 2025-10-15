@@ -18,10 +18,10 @@ const Home = () => {
       />
 
       {/* About Section */}
-      <section className="py-16 sm:py-20 bg-gradient-hero">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 animate-fade-in-up">
+      <section className="py-20 sm:py-28 md:py-32 bg-gradient-hero">
+        <div className="container mx-auto px-6 sm:px-8">
+          <div className="max-w-3xl mx-auto text-center">
+            <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-8 animate-fade-in-up">
               Advanced Drilling Technology
             </h2>
             <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed animate-fade-in">
@@ -35,12 +35,12 @@ const Home = () => {
       </section>
 
       {/* KPI Section */}
-      <section className="py-16 sm:py-20">
-        <div className="container mx-auto px-6">
-          <h2 className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-center mb-12">
+      <section className="py-20 sm:py-28 md:py-32">
+        <div className="container mx-auto px-6 sm:px-8">
+          <h2 className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-center mb-16">
             Performance That Matters
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 md:gap-12 max-w-5xl mx-auto">
             <KPICard
               value="–25%"
               label="Cycle Time"
@@ -61,12 +61,12 @@ const Home = () => {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-16 sm:py-20 bg-gradient-hero">
-        <div className="container mx-auto px-6">
-          <h2 className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-center mb-12 sm:mb-16">
+      <section className="py-20 sm:py-28 md:py-32 bg-gradient-hero">
+        <div className="container mx-auto px-6 sm:px-8">
+          <h2 className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-center mb-16 sm:mb-20">
             Why Choose Tarcad
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 md:gap-12 max-w-6xl mx-auto">
             <div className="card-industrial p-6 sm:p-8">
               <div className="text-accent text-3xl sm:text-4xl font-bold mb-4">01</div>
               <h3 className="font-heading text-xl sm:text-2xl font-bold mb-4">Advanced Automation</h3>
@@ -96,16 +96,16 @@ const Home = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 sm:py-20">
-        <div className="container mx-auto px-6">
-          <div className="card-industrial p-6 sm:p-8 md:p-12 text-center max-w-4xl mx-auto">
-            <h2 className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-6">
+      <section className="py-20 sm:py-28 md:py-32">
+        <div className="container mx-auto px-6 sm:px-8">
+          <div className="card-industrial p-8 sm:p-10 md:p-14 text-center max-w-4xl mx-auto">
+            <h2 className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-8">
               Ready to Transform Your Drilling Operations?
             </h2>
-            <p className="text-base sm:text-lg md:text-xl text-muted-foreground mb-8">
+            <p className="text-base sm:text-lg md:text-xl text-muted-foreground mb-10">
               Let's discuss how our advanced technology can deliver measurable results for your projects.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-5 justify-center">
               <Link to="/contact" className="w-full sm:w-auto">
                 <button className="btn-hero w-full sm:w-auto px-8 py-4 text-base sm:text-lg font-semibold rounded-lg">
                   Request a Quote
