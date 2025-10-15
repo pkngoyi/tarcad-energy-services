@@ -32,6 +32,7 @@ const HeroVideo = ({ title, subtitle, showCTA = true }: HeroVideoProps) => {
           className="w-full h-full object-cover motion-reduce:hidden"
           style={{ objectPosition: '50% 35%' }}
         >
+          <source src="/hero.webm" type="video/webm" />
           <source src="/hero.mp4" type="video/mp4" />
         </video>
         {/* Fallback image for prefers-reduced-motion */}
