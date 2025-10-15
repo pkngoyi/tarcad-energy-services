@@ -40,7 +40,7 @@ const Header = () => {
       }`}>
         <div className="flex items-center justify-between">
           <Link to="/" className="flex items-center px-4">
-            <img src={logoImage} alt="Tarcad Energy Services" className="h-8 w-auto" />
+            <img src={logoImage} alt="Tarcad Energy Services" className="h-12 w-auto" />
           </Link>
 
           {/* Desktop Navigation */}
