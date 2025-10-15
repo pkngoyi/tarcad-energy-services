@@ -1,6 +1,10 @@
 import ServiceCard from "@/components/ServiceCard";
 import SEO from "@/components/SEO";
 import { Drill, Compass, Activity, Wrench, Gauge, Database } from "lucide-react";
+import servicesHero from "@/assets/services-hero.jpg";
+import serviceDrilling from "@/assets/service-drilling.jpg";
+import serviceMwd from "@/assets/service-mwd.jpg";
+import serviceMpd from "@/assets/service-mpd.jpg";
 
 const Services = () => {
   const services = [
@@ -8,6 +12,7 @@ const Services = () => {
       title: "Contract Drilling",
       description: "Full-service drilling operations with experienced crews, modern rigs, and proven processes for on-time, on-budget well delivery.",
       icon: Drill,
+      image: serviceDrilling,
       features: [
         "Land and offshore rig capabilities",
         "Vertical, directional, and horizontal drilling",
@@ -19,6 +24,7 @@ const Services = () => {
       title: "Directional Drilling & MWD/LWD",
       description: "Precision wellbore placement using advanced measurement-while-drilling and logging-while-drilling technology.",
       icon: Compass,
+      image: serviceMwd,
       features: [
         "Real-time directional control",
         "High-accuracy formation evaluation",
@@ -30,6 +36,7 @@ const Services = () => {
       title: "Managed Pressure Drilling (MPD)",
       description: "Advanced well control techniques for narrow drilling windows and challenging pressure environments.",
       icon: Gauge,
+      image: serviceMpd,
       features: [
         "Automated pressure management systems",
         "Narrow mud weight window operations",
@@ -73,19 +80,32 @@ const Services = () => {
   ];
 
   return (
-    <div className="min-h-screen pt-24">
+    <div className="min-h-screen">
       <SEO 
         title="Services"
         description="Comprehensive drilling services including contract drilling, directional drilling, MWD/LWD, managed pressure drilling, rig automation, and real-time data analytics."
         keywords="contract drilling, directional drilling, MWD, LWD, managed pressure drilling, MPD, rig automation, drilling data analytics"
       />
-      {/* Hero */}
-      <section className="py-20 bg-gradient-hero">
-        <div className="container mx-auto px-4">
-          <h1 className="font-heading text-5xl md:text-6xl font-bold text-center mb-8 animate-fade-in-up">
+      {/* Hero Banner */}
+      <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img
+            src={servicesHero}
+            alt="Modern drilling rig operations at dusk"
+            className="w-full h-full object-cover"
+          />
+          <div 
+            className="absolute inset-0"
+            style={{
+              background: 'linear-gradient(to bottom, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.50) 50%, rgba(0,0,0,0.75) 100%)'
+            }}
+          />
+        </div>
+        <div className="relative z-10 container mx-auto px-6 sm:px-8 text-center">
+          <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white drop-shadow-2xl animate-fade-in-up">
             Our Services
           </h1>
-          <p className="text-xl text-muted-foreground text-center max-w-4xl mx-auto animate-fade-in">
+          <p className="text-lg sm:text-xl md:text-2xl text-white/95 max-w-4xl mx-auto animate-fade-in drop-shadow-lg">
             Comprehensive drilling and well construction services powered by automation, 
             analytics, and decades of expertise.
           </p>
@@ -93,9 +113,9 @@ const Services = () => {
       </section>
 
       {/* Services Grid */}
-      <section className="py-20">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <section className="py-20 sm:py-28 md:py-32">
+        <div className="container mx-auto px-6 sm:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
             {services.map((service, index) => (
               <ServiceCard
                 key={index}
@@ -103,6 +123,7 @@ const Services = () => {
                 description={service.description}
                 icon={service.icon}
                 features={service.features}
+                image={service.image}
               />
             ))}
           </div>
