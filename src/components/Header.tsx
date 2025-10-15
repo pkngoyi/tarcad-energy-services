@@ -39,8 +39,9 @@ const Header = () => {
         isScrolled ? "py-3" : "py-4"
       }`}>
         <div className="flex items-center justify-between">
-          <Link to="/" className="flex items-center px-4">
+          <Link to="/" className="flex items-center gap-3 px-4">
             <img src={logoImage} alt="Tarcad Energy Services" className="h-12 w-auto" />
+            <span className="text-xl font-bold text-foreground">Tarcad Energy Services</span>
           </Link>
 
           {/* Desktop Navigation */}
