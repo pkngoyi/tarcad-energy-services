@@ -1,0 +1,67 @@
+import { useEffect, useRef } from "react";
+import heroImage from "@/assets/hero-poster.jpg";
+
+interface HeroVideoProps {
+  title: string;
+  subtitle: string;
+  showCTA?: boolean;
+}
+
+const HeroVideo = ({ title, subtitle, showCTA = true }: HeroVideoProps) => {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.play().catch(() => {
+        // Autoplay blocked, use poster image
+      });
+    }
+  }, []);
+
+  return (
+    <section className="relative h-screen flex items-center justify-center overflow-hidden">
+      {/* Video Background */}
+      <div className="absolute inset-0 z-0">
+        <img
+          src={heroImage}
+          alt="Tarcad drilling rig"
+          className="w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/40 to-background"></div>
+      </div>
+
+      {/* Content */}
+      <div className="relative z-10 container mx-auto px-4 text-center">
+        <h1 className="font-heading text-5xl md:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in-up">
+          {title}
+        </h1>
+        <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto mb-8 animate-fade-in">
+          {subtitle}
+        </p>
+        {showCTA && (
+          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
+            <a href="/contact">
+              <button className="btn-hero px-8 py-4 text-lg font-semibold rounded-lg">
+                Request a Quote
+              </button>
+            </a>
+            <a href="/technology">
+              <button className="btn-secondary px-8 py-4 text-lg font-semibold rounded-lg">
+                See Our Technology
+              </button>
+            </a>
+          </div>
+        )}
+      </div>
+
+      {/* Scroll Indicator */}
+      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 animate-bounce">
+        <div className="w-6 h-10 border-2 border-accent rounded-full flex items-start justify-center p-2">
+          <div className="w-1 h-3 bg-accent rounded-full"></div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default HeroVideo;
