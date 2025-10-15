@@ -9,9 +9,9 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Company Info */}
           <div>
-            <img src={logoImage} alt="Tarcad Energy" className="h-12 w-auto mb-4" />
+            <img src={logoImage} alt="Tarcad Energy Services" className="h-12 w-auto mb-4" />
             <p className="text-muted-foreground text-sm">
-              Advanced drilling technology for oil, gas, and geothermal energy.
+              Tarcad Energy Services is a Canadian-based drilling technology company delivering advanced, automated, and data-driven drilling solutions worldwide.
             </p>
           </div>
 
@@ -84,7 +84,13 @@ const Footer = () => {
                 </a>
               </li>
               <li className="flex items-start space-x-2">
-                <a href="#" className="text-accent hover:text-accent/80 transition-colors">
+                <a 
+                  href="https://www.linkedin.com/company/tarcad" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-accent hover:text-accent/80 transition-colors"
+                  aria-label="Visit Tarcad Energy Services on LinkedIn"
+                >
                   <Linkedin size={20} />
                 </a>
               </li>
