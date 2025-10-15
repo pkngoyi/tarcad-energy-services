@@ -37,17 +37,17 @@ const Home = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             <KPICard
               value="–25%"
-              label="Cycle Time Reduction"
+              label="Cycle Time"
               icon={<TrendingDown size={40} />}
             />
             <KPICard
               value="+18%"
-              label="Rate of Penetration Improvement"
+              label="ROP Improvement"
               icon={<TrendingUp size={40} />}
             />
             <KPICard
               value="0"
-              label="Goal: Zero Incidents"
+              label="Goal Incidents"
               icon={<Shield size={40} />}
             />
           </div>
