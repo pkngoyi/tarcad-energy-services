@@ -1,5 +1,10 @@
 import { TrendingUp, Gauge, Target, Activity } from "lucide-react";
 import SEO from "@/components/SEO";
+import caseStudiesBg from "@/assets/case-studies-bg.jpg";
+import caseHpht from "@/assets/case-hpht.jpg";
+import caseHorizontal from "@/assets/case-horizontal.jpg";
+import caseOffshore from "@/assets/case-offshore.jpg";
+import caseHealth from "@/assets/case-health.jpg";
 
 const CaseStudies = () => {
   const cases = [
@@ -14,6 +19,7 @@ const CaseStudies = () => {
         "Successfully reached TD with stable wellbore"
       ],
       icon: Gauge,
+      image: caseHpht,
       metrics: {
         timeReduction: "15%",
         incidents: "0",
@@ -31,6 +37,7 @@ const CaseStudies = () => {
         "Wellbore placement within 2m of target zone"
       ],
       icon: TrendingUp,
+      image: caseHorizontal,
       metrics: {
         timeReduction: "20%",
         ropImprovement: "+12%",
@@ -48,6 +55,7 @@ const CaseStudies = () => {
         "Enabled well completion on third attempt"
       ],
       icon: Target,
+      image: caseOffshore,
       metrics: {
         pressureControl: "±0.1 ppg",
         incidents: "0",
@@ -65,6 +73,7 @@ const CaseStudies = () => {
         "Improved operational uptime to 94%"
       ],
       icon: Activity,
+      image: caseHealth,
       metrics: {
         downtimeReduction: "35%",
         costSavings: "22%",
@@ -81,12 +90,20 @@ const CaseStudies = () => {
         keywords="drilling case studies, HPHT drilling, horizontal drilling, MPD case studies, rig efficiency, drilling performance, oil and gas case studies"
       />
       {/* Hero */}
-      <section className="py-20 bg-gradient-hero">
-        <div className="container mx-auto px-4">
-          <h1 className="font-heading text-5xl md:text-6xl font-bold text-center mb-8 animate-fade-in-up">
+      <section className="relative py-20 overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img
+            src={caseStudiesBg}
+            alt="Industrial drilling operations background"
+            className="w-full h-full object-cover"
+            style={{ filter: 'blur(8px) brightness(0.4)' }}
+          />
+        </div>
+        <div className="relative z-10 container mx-auto px-4">
+          <h1 className="font-heading text-5xl md:text-6xl font-bold text-center mb-8 text-white animate-fade-in-up drop-shadow-2xl">
             Case Studies
           </h1>
-          <p className="text-xl text-muted-foreground text-center max-w-4xl mx-auto animate-fade-in">
+          <p className="text-xl text-white/95 text-center max-w-4xl mx-auto animate-fade-in drop-shadow-lg">
             Real-world results from capability-based, anonymized drilling operations. 
             Performance metrics that demonstrate our technology's impact.
           </p>
@@ -100,60 +117,75 @@ const CaseStudies = () => {
             {cases.map((caseStudy, index) => {
               const Icon = caseStudy.icon;
               return (
-                <div key={index} className="card-industrial p-8">
-                  <div className="flex items-start space-x-6">
-                    <div className="flex-shrink-0">
-                      <div className="p-4 bg-accent/10 rounded-lg">
-                        <Icon className="h-12 w-12 text-accent" />
+                <div key={index} className="card-industrial overflow-hidden">
+                  {/* Header Image */}
+                  <div className="relative h-64 overflow-hidden">
+                    <img
+                      src={caseStudy.image}
+                      alt={`${caseStudy.title} project visualization`}
+                      className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      style={{ filter: 'brightness(0.85)' }}
+                    />
+                    <div 
+                      className="absolute inset-0"
+                      style={{
+                        background: 'linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%)'
+                      }}
+                    />
+                    <div className="absolute top-6 left-6">
+                      <div className="p-3 bg-accent/90 rounded-lg shadow-lg">
+                        <Icon className="h-8 w-8 text-white" />
                       </div>
                     </div>
-                    <div className="flex-1">
-                      <h3 className="font-heading text-3xl font-bold mb-4">
-                        {caseStudy.title}
-                      </h3>
-                      
-                      <div className="mb-6">
-                        <h4 className="font-heading text-lg font-semibold text-accent mb-2">
-                          Challenge
-                        </h4>
-                        <p className="text-muted-foreground">
-                          {caseStudy.challenge}
-                        </p>
-                      </div>
+                  </div>
+                  
+                  {/* Content */}
+                  <div className="p-8">
+                    <h3 className="font-heading text-3xl font-bold mb-4">
+                      {caseStudy.title}
+                    </h3>
+                    
+                    <div className="mb-6">
+                      <h4 className="font-heading text-lg font-semibold text-accent mb-2">
+                        Challenge
+                      </h4>
+                      <p className="text-muted-foreground">
+                        {caseStudy.challenge}
+                      </p>
+                    </div>
 
-                      <div className="mb-6">
-                        <h4 className="font-heading text-lg font-semibold text-accent mb-2">
-                          Solution
-                        </h4>
-                        <p className="text-muted-foreground">
-                          {caseStudy.solution}
-                        </p>
-                      </div>
+                    <div className="mb-6">
+                      <h4 className="font-heading text-lg font-semibold text-accent mb-2">
+                        Solution
+                      </h4>
+                      <p className="text-muted-foreground">
+                        {caseStudy.solution}
+                      </p>
+                    </div>
 
-                      <div className="mb-6">
-                        <h4 className="font-heading text-lg font-semibold text-accent mb-3">
-                          Results
-                        </h4>
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                          {caseStudy.results.map((result, idx) => (
-                            <div key={idx} className="flex items-start space-x-2">
-                              <span className="text-accent mt-1">▸</span>
-                              <span className="text-muted-foreground text-sm">{result}</span>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-
-                      <div className="flex flex-wrap gap-4 pt-4 border-t border-border/50">
-                        {Object.entries(caseStudy.metrics).map(([key, value]) => (
-                          <div key={key} className="bg-accent/5 px-4 py-2 rounded-lg">
-                            <div className="text-accent font-bold text-xl">{value}</div>
-                            <div className="text-xs text-muted-foreground capitalize">
-                              {key.replace(/([A-Z])/g, ' $1').trim()}
-                            </div>
+                    <div className="mb-6">
+                      <h4 className="font-heading text-lg font-semibold text-accent mb-3">
+                        Results
+                      </h4>
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        {caseStudy.results.map((result, idx) => (
+                          <div key={idx} className="flex items-start space-x-2">
+                            <span className="text-accent mt-1">▸</span>
+                            <span className="text-muted-foreground text-sm">{result}</span>
                           </div>
                         ))}
                       </div>
+                    </div>
+
+                    <div className="flex flex-wrap gap-4 pt-4 border-t border-border/50">
+                      {Object.entries(caseStudy.metrics).map(([key, value]) => (
+                        <div key={key} className="bg-accent/5 px-4 py-2 rounded-lg">
+                          <div className="text-accent font-bold text-xl">{value}</div>
+                          <div className="text-xs text-muted-foreground capitalize">
+                            {key.replace(/([A-Z])/g, ' $1').trim()}
+                          </div>
+                        </div>
+                      ))}
                     </div>
                   </div>
                 </div>
