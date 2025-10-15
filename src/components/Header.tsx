@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -6,7 +6,17 @@ import logoImage from "@/assets/logo.svg";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 20);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const navigation = [
     { name: "Home", path: "/" },
@@ -22,26 +32,30 @@ const Header = () => {
   ];
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
-      <nav className="container mx-auto px-4 py-4">
+    <header className={`fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border transition-all duration-300 ${
+      isScrolled ? "shadow-[0_4px_12px_rgba(255,255,255,0.08)]" : ""
+    }`}>
+      <nav className={`container mx-auto px-4 transition-all duration-300 ${
+        isScrolled ? "py-3" : "py-4"
+      }`}>
         <div className="flex items-center justify-between">
           <Link to="/" className="flex items-center space-x-3">
             <img src={logoImage} alt="Tarcad Energy Services" className="h-12 w-auto" />
-            <span className="font-heading font-bold text-lg hidden md:block">
-              Tarcad Energy
+            <span className="font-heading font-bold text-lg whitespace-nowrap">
+              Tarcad Energy Services
             </span>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center space-x-1">
+          <div className="hidden lg:flex items-center gap-[0.225rem]">
             {navigation.map((item) => (
               <Link
                 key={item.path}
                 to={item.path}
-                className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
+                className={`px-3 py-2 rounded-md text-sm font-medium transition-colors relative ${
                   location.pathname === item.path
-                    ? "text-accent"
-                    : "text-foreground hover:text-accent"
+                    ? "text-highvis-yellow after:absolute after:bottom-1 after:left-3 after:right-3 after:h-0.5 after:bg-highvis-yellow"
+                    : "text-foreground hover:text-highvis-yellow"
                 }`}
               >
                 {item.name}
