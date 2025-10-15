@@ -1,8 +1,6 @@
 import { Globe, Target, Users } from "lucide-react";
 import SEO from "@/components/SEO";
 import aboutHero from "@/assets/about-hero.jpg";
-import aboutTeam from "@/assets/about-team.jpg";
-import aboutOperations from "@/assets/about-operations.jpg";
 
 const About = () => {
   return (
@@ -35,28 +33,6 @@ const About = () => {
             A global drilling technology company headquartered in Calgary, delivering precision 
             well construction worldwide through direct operations and strategic partnerships.
           </p>
-        </div>
-      </section>
-
-      {/* Image Showcase Section */}
-      <section className="py-20 sm:py-28 md:py-32">
-        <div className="container mx-auto px-6 sm:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 max-w-6xl mx-auto">
-            <div className="overflow-hidden rounded-2xl shadow-card">
-              <img
-                src={aboutTeam}
-                alt="Diverse drilling engineering team collaborating in modern control room"
-                className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
-              />
-            </div>
-            <div className="overflow-hidden rounded-2xl shadow-card">
-              <img
-                src={aboutOperations}
-                alt="Drilling operations with advanced automated equipment on site"
-                className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
-              />
-            </div>
-          </div>
         </div>
       </section>
 
