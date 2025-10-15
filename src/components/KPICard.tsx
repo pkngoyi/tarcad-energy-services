@@ -6,16 +6,25 @@ interface KPICardProps {
 
 const KPICard = ({ value, label, icon }: KPICardProps) => {
   return (
-    <div className="card-industrial p-6 text-center group bg-card/95 backdrop-blur-sm">
+    <div 
+      className="p-6 text-center group rounded-xl backdrop-blur-sm"
+      style={{
+        background: 'rgba(0,0,0,0.35)',
+        border: '1px solid rgba(255,255,255,0.12)'
+      }}
+    >
       {icon && (
         <div className="flex justify-center mb-4 text-accent group-hover:scale-110 transition-transform">
           {icon}
         </div>
       )}
-      <div className="gradient-text text-4xl md:text-5xl font-heading font-bold mb-2 drop-shadow-lg">
+      <div 
+        className="text-4xl md:text-5xl font-heading font-bold mb-2 drop-shadow-lg"
+        style={{ color: '#FFD447' }}
+      >
         {value}
       </div>
-      <p className="text-foreground text-sm md:text-base font-medium">{label}</p>
+      <p className="text-gray-300 text-sm md:text-base font-medium">{label}</p>
     </div>
   );
 };
