@@ -53,28 +53,28 @@ const HeroVideo = ({ title, subtitle, showCTA = true }: HeroVideoProps) => {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 container mx-auto px-4 text-center">
+      <div className="relative z-10 container mx-auto px-6 text-center">
         <h1 
-          className="font-heading text-5xl md:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in-up"
+          className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-6 animate-fade-in-up"
           style={{ textShadow: '1px 2px 4px rgba(0,0,0,0.35)' }}
         >
           {title}
         </h1>
         <p 
-          className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto mb-8 animate-fade-in"
+          className="text-base sm:text-lg md:text-xl lg:text-2xl text-muted-foreground max-w-4xl mx-auto mb-8 animate-fade-in leading-relaxed"
           style={{ textShadow: '1px 2px 3px rgba(0,0,0,0.35)' }}
         >
           {subtitle}
         </p>
         {showCTA && (
-          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
-            <a href="/services">
-              <button className="btn-hero px-8 py-4 text-lg font-semibold rounded-lg">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in px-4">
+            <a href="/services" className="w-full sm:w-auto">
+              <button className="btn-hero w-full sm:w-auto px-8 py-4 text-base sm:text-lg font-semibold rounded-lg">
                 Our Services
               </button>
             </a>
-            <a href="/technology">
-              <button className="btn-secondary px-8 py-4 text-lg font-semibold rounded-lg">
+            <a href="/technology" className="w-full sm:w-auto">
+              <button className="btn-secondary w-full sm:w-auto px-8 py-4 text-base sm:text-lg font-semibold rounded-lg">
                 Our Innovation
               </button>
             </a>
