@@ -46,17 +46,24 @@ const HeroVideo = ({ title, subtitle, showCTA = true }: HeroVideoProps) => {
         <div 
           className="absolute inset-0" 
           style={{
-            background: 'linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.35) 50%, rgba(0,0,0,0.75) 100%)'
+            background: 'linear-gradient(to bottom, rgba(0,0,0,0.60) 0%, rgba(0,0,0,0.40) 50%, rgba(0,0,0,0.80) 100%)',
+            transition: 'opacity 0.3s ease'
           }}
         ></div>
       </div>
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-4 text-center">
-        <h1 className="font-heading text-5xl md:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in-up">
+        <h1 
+          className="font-heading text-5xl md:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in-up"
+          style={{ textShadow: '1px 2px 4px rgba(0,0,0,0.35)' }}
+        >
           {title}
         </h1>
-        <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto mb-8 animate-fade-in">
+        <p 
+          className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto mb-8 animate-fade-in"
+          style={{ textShadow: '1px 2px 3px rgba(0,0,0,0.35)' }}
+        >
           {subtitle}
         </p>
         {showCTA && (
