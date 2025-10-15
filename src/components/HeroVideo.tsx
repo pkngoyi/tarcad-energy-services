@@ -40,14 +40,14 @@ const HeroVideo = ({ title, subtitle, showCTA = true }: HeroVideoProps) => {
         </p>
         {showCTA && (
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
-            <a href="/contact">
+            <a href="/services">
               <button className="btn-hero px-8 py-4 text-lg font-semibold rounded-lg">
-                Request a Quote
+                Our Services
               </button>
             </a>
             <a href="/technology">
               <button className="btn-secondary px-8 py-4 text-lg font-semibold rounded-lg">
-                See Our Technology
+                Our Innovation
               </button>
             </a>
           </div>
