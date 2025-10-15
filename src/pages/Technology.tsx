@@ -1,6 +1,10 @@
 import { Bot, LineChart, Thermometer, HeartPulse, Cpu } from "lucide-react";
 import ServiceCard from "@/components/ServiceCard";
 import SEO from "@/components/SEO";
+import techAutomation from "@/assets/tech-automation.jpg";
+import techAnalytics from "@/assets/tech-analytics.jpg";
+import techSensors from "@/assets/tech-sensors.jpg";
+import techMonitoring from "@/assets/tech-monitoring.jpg";
 
 const Technology = () => {
   const technologies = [
@@ -8,6 +12,7 @@ const Technology = () => {
       title: "Automation & Robotics",
       description: "Advanced rig automation systems reduce human error and increase operational consistency.",
       icon: Bot,
+      image: techAutomation,
       features: [
         "Automated pipe handling systems",
         "Robotic drilling control",
@@ -19,6 +24,7 @@ const Technology = () => {
       title: "Real-Time Data & Optimization",
       description: "Live data analytics enable instant decision-making and continuous performance improvement.",
       icon: LineChart,
+      image: techAnalytics,
       features: [
         "Real-time rig monitoring dashboards",
         "Predictive performance analytics",
@@ -30,6 +36,7 @@ const Technology = () => {
       title: "High-Temperature MWD Systems",
       description: "Proven measurement-while-drilling tools for HPHT and geothermal applications.",
       icon: Thermometer,
+      image: techSensors,
       features: [
         "Rated for 150–200°C operations",
         "Real-time directional and formation data",
@@ -41,6 +48,7 @@ const Technology = () => {
       title: "Rig Health Monitoring",
       description: "Predictive maintenance systems that detect issues before they cause downtime.",
       icon: HeartPulse,
+      image: techMonitoring,
       features: [
         "Continuous equipment health tracking",
         "Vibration and wear pattern analysis",
@@ -80,6 +88,7 @@ const Technology = () => {
                 title={tech.title}
                 description={tech.description}
                 icon={tech.icon}
+                image={tech.image}
                 features={tech.features}
               />
             ))}
