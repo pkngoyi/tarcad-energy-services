@@ -3,19 +3,10 @@ import KPICard from "@/components/KPICard";
 import SEO from "@/components/SEO";
 import { TrendingDown, TrendingUp, Shield } from "lucide-react";
 import { Link } from "react-router-dom";
-
 const Home = () => {
-  return (
-    <div>
-      <SEO 
-        title="Home"
-        description="Advanced drilling services powered by automation, analytics, and HSE — delivering faster wells with lower risk. Oil & gas and geothermal."
-        keywords="drilling services, oil and gas, geothermal energy, automation, directional drilling, MWD, LWD, drilling technology"
-      />
-      <HeroVideo
-        title="Delivering Precision, Power, and Performance in Every Well"
-        subtitle="Advanced drilling for oil & gas — and transition-ready capabilities for geothermal energy"
-      />
+  return <div>
+      <SEO title="Home" description="Advanced drilling services powered by automation, analytics, and HSE — delivering faster wells with lower risk. Oil & gas and geothermal." keywords="drilling services, oil and gas, geothermal energy, automation, directional drilling, MWD, LWD, drilling technology" />
+      <HeroVideo title="Delivering Precision, Power, and Performance in Every Well" subtitle="Advanced drilling for oil & gas — and transition-ready capabilities for geothermal energy" />
 
       {/* About Section */}
       <section className="py-20 sm:py-28 md:py-32 bg-gradient-hero">
@@ -24,12 +15,7 @@ const Home = () => {
             <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-8 animate-fade-in-up">
               Advanced Drilling Technology
             </h2>
-            <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed animate-fade-in">
-              Tarcad Energy Services is a Canadian-based drilling technology company delivering 
-              advanced, automated, and data-driven drilling solutions worldwide. We operate directly 
-              or via regional partnerships to deliver precision well construction with unmatched 
-              safety and efficiency.
-            </p>
+            <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed animate-fade-in">Tarcad Energy Services Inc. is a Canadian-based drilling technology company delivering advanced, automated, and data-driven drilling solutions worldwide. We operate directly or via regional partnerships to deliver precision well construction with unmatched safety and efficiency.</p>
           </div>
         </div>
       </section>
@@ -41,21 +27,9 @@ const Home = () => {
             Performance That Matters
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 md:gap-12 max-w-5xl mx-auto">
-            <KPICard
-              value="–25%"
-              label="Cycle Time"
-              icon={<TrendingDown size={40} />}
-            />
-            <KPICard
-              value="+18%"
-              label="ROP Improvement"
-              icon={<TrendingUp size={40} />}
-            />
-            <KPICard
-              value="0"
-              label="Goal Incidents"
-              icon={<Shield size={40} />}
-            />
+            <KPICard value="–25%" label="Cycle Time" icon={<TrendingDown size={40} />} />
+            <KPICard value="+18%" label="ROP Improvement" icon={<TrendingUp size={40} />} />
+            <KPICard value="0" label="Goal Incidents" icon={<Shield size={40} />} />
           </div>
         </div>
       </section>
@@ -120,8 +94,6 @@ const Home = () => {
           </div>
         </div>
       </section>
-    </div>
-  );
+    </div>;
 };
-
 export default Home;
