@@ -119,6 +119,45 @@ const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType =
       document.head.appendChild(twitterImage);
     }
     twitterImage.setAttribute("content", `https://www.tarcadenergy.com${ogImage}`);
+
+    // JSON-LD Structured Data
+    let jsonLdScript = document.querySelector('script[type="application/ld+json"]');
+    if (!jsonLdScript) {
+      jsonLdScript = document.createElement("script");
+      jsonLdScript.setAttribute("type", "application/ld+json");
+      document.head.appendChild(jsonLdScript);
+    }
+    
+    const structuredData = {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tarcad Energy Services",
+      "url": "https://www.tarcadenergy.com",
+      "logo": "https://www.tarcadenergy.com/og-image.jpg",
+      "description": "Tarcad Energy Services is a Canadian-based drilling technology company delivering precision, performance, and geothermal-ready capabilities for oil & gas operations.",
+      "foundingDate": "2024",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "150 4th Street",
+        "addressLocality": "Lethbridge",
+        "addressRegion": "AB",
+        "postalCode": "T1J 5G4",
+        "addressCountry": "CA"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-587-645-1166",
+        "contactType": "customer service",
+        "email": "info@tarcadenergy.com",
+        "areaServed": "Global",
+        "availableLanguage": ["English"]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/tarcad"
+      ]
+    };
+    
+    jsonLdScript.textContent = JSON.stringify(structuredData);
   }, [title, description, keywords, ogImage, ogType, canonicalUrl]);
 
   return null;
