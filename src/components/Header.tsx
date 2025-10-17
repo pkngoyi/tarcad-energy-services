@@ -40,8 +40,13 @@ const Header = () => {
       }`}>
         <div className="flex items-center justify-between gap-8">
           {/* Logo Section */}
-          <Link to="/" className="flex items-center gap-3 flex-shrink-0">
+          <Link to="/" className="flex items-center gap-3 flex-shrink-0 group">
             <img src={logoImage} alt="Tarcad Energy Services" className="h-10 w-auto" />
+            {/* Mobile/Tablet brand name - shows below 1024px */}
+            <span className="lg:hidden text-base sm:text-lg font-medium text-white whitespace-nowrap transition-opacity group-hover:opacity-80">
+              Tarcad Energy Services
+            </span>
+            {/* Desktop brand name - shows on xl screens */}
             <span className="hidden xl:block text-lg font-bold text-foreground whitespace-nowrap">
               Tarcad Energy Services
             </span>
