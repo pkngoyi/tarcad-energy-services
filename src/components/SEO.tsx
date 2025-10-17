@@ -120,7 +120,7 @@ const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType =
     }
     twitterImage.setAttribute("content", `https://www.tarcadenergy.com${ogImage}`);
 
-    // JSON-LD Structured Data
+    // JSON-LD Structured Data - Organization and LocalBusiness schemas
     let jsonLdScript = document.querySelector('script[type="application/ld+json"]');
     if (!jsonLdScript) {
       jsonLdScript = document.createElement("script");
@@ -128,34 +128,68 @@ const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType =
       document.head.appendChild(jsonLdScript);
     }
     
-    const structuredData = {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Tarcad Energy Services",
-      "url": "https://www.tarcadenergy.com",
-      "logo": "https://www.tarcadenergy.com/og-image.jpg",
-      "description": "Tarcad Energy Services is a Canadian-based drilling technology company delivering precision, performance, and geothermal-ready capabilities for oil & gas operations.",
-      "foundingDate": "2024",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "150 4th Street",
-        "addressLocality": "Lethbridge",
-        "addressRegion": "AB",
-        "postalCode": "T1J 5G4",
-        "addressCountry": "CA"
+    const structuredData = [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Tarcad Energy Services",
+        "url": "https://www.tarcadenergy.com",
+        "logo": "https://www.tarcadenergy.com/og-image.jpg",
+        "description": "Tarcad Energy Services is a Canadian-based drilling technology company delivering precision, performance, and geothermal-ready capabilities for oil & gas operations.",
+        "foundingDate": "2024",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "150 4th Street",
+          "addressLocality": "Lethbridge",
+          "addressRegion": "AB",
+          "postalCode": "T1J 5G4",
+          "addressCountry": "CA"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+1-587-645-1166",
+          "contactType": "customer service",
+          "email": "info@tarcadenergy.com",
+          "areaServed": "Global",
+          "availableLanguage": ["English"]
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/tarcad"
+        ]
       },
-      "contactPoint": {
-        "@type": "ContactPoint",
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Tarcad Energy Services",
+        "image": "https://www.tarcadenergy.com/og-image.jpg",
+        "url": "https://www.tarcadenergy.com",
         "telephone": "+1-587-645-1166",
-        "contactType": "customer service",
         "email": "info@tarcadenergy.com",
-        "areaServed": "Global",
-        "availableLanguage": ["English"]
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/tarcad"
-      ]
-    };
+        "priceRange": "$$$",
+        "description": "Tarcad Energy Services is a Canadian-based drilling technology company providing advanced oil & gas and geothermal drilling solutions powered by automation, analytics, and HSE excellence.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "150 4th Street",
+          "addressLocality": "Lethbridge",
+          "addressRegion": "AB",
+          "postalCode": "T1J 5G4",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 49.6935,
+          "longitude": -112.8418
+        },
+        "areaServed": {
+          "@type": "Place",
+          "name": "Canada and International"
+        },
+        "openingHours": "Mo-Fr 08:00-17:00",
+        "sameAs": [
+          "https://www.linkedin.com/company/tarcad"
+        ]
+      }
+    ];
     
     jsonLdScript.textContent = JSON.stringify(structuredData);
   }, [title, description, keywords, ogImage, ogType, canonicalUrl]);
