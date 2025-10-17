@@ -1,10 +1,8 @@
 import { Link } from "react-router-dom";
 import { Mail, MapPin, Linkedin } from "lucide-react";
 import logoImage from "@/assets/logo-light.svg";
-
 const Footer = () => {
-  return (
-    <footer className="bg-energy-blue-dark border-t border-border">
+  return <footer className="bg-energy-blue-dark border-t border-border">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Company Info */}
@@ -75,7 +73,7 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start space-x-2 text-muted-foreground">
                 <MapPin size={18} className="mt-1 flex-shrink-0" />
-                <span className="text-sm">Calgary, Alberta, Canada</span>
+                <span className="text-sm">150 4th Street, Lethbridge, AB, T1J 5G4, Canada</span>
               </li>
               <li className="flex items-start space-x-2 text-muted-foreground">
                 <Mail size={18} className="mt-1 flex-shrink-0" />
@@ -84,13 +82,7 @@ const Footer = () => {
                 </a>
               </li>
               <li className="flex items-start space-x-2">
-                <a 
-                  href="https://www.linkedin.com/company/tarcad" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-accent hover:text-accent/80 transition-colors"
-                  aria-label="Visit Tarcad Energy Services on LinkedIn"
-                >
+                <a href="https://www.linkedin.com/company/tarcad" target="_blank" rel="noopener noreferrer" className="text-accent hover:text-accent/80 transition-colors" aria-label="Visit Tarcad Energy Services on LinkedIn">
                   <Linkedin size={20} />
                 </a>
               </li>
@@ -104,8 +96,6 @@ const Footer = () => {
           </p>
         </div>
       </div>
-    </footer>
-  );
+    </footer>;
 };
-
 export default Footer;

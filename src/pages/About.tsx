@@ -1,38 +1,22 @@
 import { Globe, Target, Users } from "lucide-react";
 import SEO from "@/components/SEO";
 import aboutHero from "@/assets/about-hero.jpg";
-
 const About = () => {
-  return (
-    <div className="min-h-screen">
-      <SEO 
-        title="About Us"
-        description="Global drilling technology company headquartered in Calgary, delivering precision well construction worldwide through direct operations and strategic partnerships."
-        keywords="drilling company, Calgary energy services, global drilling operations, oil and gas technology, drilling partnerships"
-      />
+  return <div className="min-h-screen">
+      <SEO title="About Us" description="Global drilling technology company headquartered in Calgary, delivering precision well construction worldwide through direct operations and strategic partnerships." keywords="drilling company, Calgary energy services, global drilling operations, oil and gas technology, drilling partnerships" />
       {/* Hero Banner Section */}
       <section className="relative h-[70vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img
-            src={aboutHero}
-            alt="Modern offshore drilling rig at golden hour with advanced technology"
-            className="w-full h-full object-cover"
-          />
-          <div 
-            className="absolute inset-0"
-            style={{
-              background: 'linear-gradient(to bottom, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0.75) 100%)'
-            }}
-          />
+          <img src={aboutHero} alt="Modern offshore drilling rig at golden hour with advanced technology" className="w-full h-full object-cover" />
+          <div className="absolute inset-0" style={{
+          background: 'linear-gradient(to bottom, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0.75) 100%)'
+        }} />
         </div>
         <div className="relative z-10 container mx-auto px-6 sm:px-8 text-center">
           <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-8 text-white drop-shadow-2xl animate-fade-in-up">
             About Tarcad Energy
           </h1>
-          <p className="text-lg sm:text-xl md:text-2xl text-white/95 max-w-4xl mx-auto animate-fade-in drop-shadow-lg">
-            A global drilling technology company headquartered in Calgary, delivering precision 
-            well construction worldwide through direct operations and strategic partnerships.
-          </p>
+          <p className="text-lg sm:text-xl md:text-2xl text-white/95 max-w-4xl mx-auto animate-fade-in drop-shadow-lg">A global drilling technology company headquartered in Lethbridge, delivering precision well construction worldwide through direct operations and strategic partnerships.</p>
         </div>
       </section>
 
@@ -74,11 +58,7 @@ const About = () => {
           <div className="max-w-4xl mx-auto">
             <h2 className="font-heading text-4xl font-bold mb-8 text-center">Our Story</h2>
             <div className="space-y-6 text-lg text-muted-foreground">
-              <p>
-                Tarcad Energy Services was founded on the belief that drilling operations should be 
-                safer, faster, and smarter. Based in Calgary, Alberta — the heart of Canada's energy 
-                sector — we've built our reputation on innovation, reliability, and results.
-              </p>
+              <p>Tarcad Energy Services was founded on the belief that drilling operations should be safer, faster, and smarter. Based in Lethbridge, Alberta — the heart of Canada's energy sector — we've built our reputation on innovation, reliability, and results.</p>
               <p>
                 We operate directly in key markets and through carefully structured partnerships in 
                 others, ensuring that our technology and expertise reach projects worldwide while 
@@ -131,8 +111,6 @@ const About = () => {
           </div>
         </div>
       </section>
-    </div>
-  );
+    </div>;
 };
-
 export default About;
