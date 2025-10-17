@@ -76,9 +76,9 @@ const Services = () => {
   return (
     <div className="min-h-screen">
       <SEO 
-        title="Services"
-        description="Comprehensive drilling services including contract drilling, directional drilling, MWD/LWD, managed pressure drilling, rig automation, and real-time data analytics."
-        keywords="contract drilling, directional drilling, MWD, LWD, managed pressure drilling, MPD, rig automation, drilling data analytics"
+        title="Drilling Services | Oil & Gas and Geothermal Solutions"
+        description="Explore our full range of drilling and directional services for oil & gas and geothermal wells — engineered for precision and safety."
+        keywords="contract drilling, directional drilling, MWD, LWD, geothermal drilling, drilling contractors"
       />
       {/* Hero Banner */}
       <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden">

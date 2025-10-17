@@ -5,7 +5,11 @@ import { TrendingDown, TrendingUp, Shield } from "lucide-react";
 import { Link } from "react-router-dom";
 const Home = () => {
   return <div>
-      <SEO title="Home" description="Advanced drilling services powered by automation, analytics, and HSE — delivering faster wells with lower risk. Oil & gas and geothermal." keywords="drilling services, oil and gas, geothermal energy, automation, directional drilling, MWD, LWD, drilling technology" />
+      <SEO 
+        title="Precision, Power & Performance in Every Well" 
+        description="Advanced drilling for oil & gas — and transition-ready geothermal capabilities. We deliver precision, power, and performance with next-generation rig technology." 
+        keywords="drilling services, oil and gas, geothermal energy, directional drilling, MWD, LWD, rig technology, Canada"
+      />
       <HeroVideo title="Delivering Precision, Power, and Performance in Every Well" subtitle="Advanced drilling for oil & gas — and transition-ready capabilities for geothermal energy" />
 
       {/* About Section */}

@@ -44,7 +44,7 @@ const Contact = () => {
     <div className="min-h-screen pt-24">
       <SEO 
         title="Contact Us"
-        description="Contact Tarcad Energy Services for drilling projects, partnerships, or inquiries. Calgary headquarters serving oil & gas and geothermal operations worldwide."
+        description="Get in touch with Tarcad Energy Services for project inquiries, partnerships, or service quotes. Based in Calgary, serving clients globally."
         keywords="contact Tarcad, drilling services contact, Calgary drilling company, oil and gas contact, geothermal drilling inquiry"
       />
       {/* Hero */}

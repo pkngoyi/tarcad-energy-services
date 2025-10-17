@@ -3,7 +3,11 @@ import SEO from "@/components/SEO";
 import aboutHero from "@/assets/about-hero.jpg";
 const About = () => {
   return <div className="min-h-screen">
-      <SEO title="About Us" description="Global drilling technology company headquartered in Calgary, delivering precision well construction worldwide through direct operations and strategic partnerships." keywords="drilling company, Calgary energy services, global drilling operations, oil and gas technology, drilling partnerships" />
+      <SEO 
+        title="About Us" 
+        description="Learn about Tarcad Energy Services — a Canadian-based drilling technology company dedicated to safer, smarter, and more efficient oil & gas and geothermal drilling solutions." 
+        keywords="Tarcad Energy, drilling company, geothermal, oil and gas, Canada"
+      />
       {/* Hero Banner Section */}
       <section className="relative h-[70vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">

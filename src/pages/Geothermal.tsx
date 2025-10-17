@@ -5,8 +5,8 @@ const Geothermal = () => {
   return (
     <div className="min-h-screen pt-24">
       <SEO 
-        title="Geothermal Energy"
-        description="Oil & gas drilling precision applied to geothermal — high-temperature tools, analytics, and safe, cost-efficient well delivery."
+        title="Geothermal Drilling | Clean Energy from the Earth"
+        description="Bringing decades of oil & gas drilling experience to renewable energy. Tarcad Energy provides turnkey geothermal well services for sustainable power generation."
         keywords="geothermal drilling, geothermal energy, EGS, enhanced geothermal systems, high temperature drilling, geothermal wells, renewable energy drilling"
       />
       {/* Hero */}

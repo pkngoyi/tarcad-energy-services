@@ -9,8 +9,8 @@ const SafetyESG = () => {
   return (
     <div className="min-h-screen pt-24">
       <SEO 
-        title="Safety & ESG"
-        description="HSE management, competency development, environmental stewardship, and transparent ESG reporting built into every drilling operation."
+        title="Safety & ESG | Committed to Responsible Operations"
+        description="Our Safety and ESG commitment ensures environmental responsibility, workplace safety, and social accountability across every project."
         keywords="HSE management, drilling safety, environmental stewardship, ESG reporting, emissions management, safety culture, competency training"
       />
       {/* Hero */}

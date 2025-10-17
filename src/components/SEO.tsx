@@ -1,12 +1,18 @@
 import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 
 interface SEOProps {
   title: string;
   description: string;
   keywords?: string;
+  ogImage?: string;
+  ogType?: string;
 }
 
-const SEO = ({ title, description, keywords }: SEOProps) => {
+const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType = "website" }: SEOProps) => {
+  const location = useLocation();
+  const canonicalUrl = `https://www.tarcadenergy.com${location.pathname}`;
+  
   useEffect(() => {
     // Update title
     document.title = `${title} | Tarcad Energy Services`;
@@ -31,6 +37,15 @@ const SEO = ({ title, description, keywords }: SEOProps) => {
       metaKeywords.setAttribute("content", keywords);
     }
 
+    // Canonical link
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.setAttribute("rel", "canonical");
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute("href", canonicalUrl);
+
     // Open Graph tags
     let ogTitle = document.querySelector('meta[property="og:title"]');
     if (!ogTitle) {
@@ -47,7 +62,64 @@ const SEO = ({ title, description, keywords }: SEOProps) => {
       document.head.appendChild(ogDescription);
     }
     ogDescription.setAttribute("content", description);
-  }, [title, description, keywords]);
+
+    let ogImageTag = document.querySelector('meta[property="og:image"]');
+    if (!ogImageTag) {
+      ogImageTag = document.createElement("meta");
+      ogImageTag.setAttribute("property", "og:image");
+      document.head.appendChild(ogImageTag);
+    }
+    ogImageTag.setAttribute("content", `https://www.tarcadenergy.com${ogImage}`);
+
+    let ogTypeTag = document.querySelector('meta[property="og:type"]');
+    if (!ogTypeTag) {
+      ogTypeTag = document.createElement("meta");
+      ogTypeTag.setAttribute("property", "og:type");
+      document.head.appendChild(ogTypeTag);
+    }
+    ogTypeTag.setAttribute("content", ogType);
+
+    let ogUrl = document.querySelector('meta[property="og:url"]');
+    if (!ogUrl) {
+      ogUrl = document.createElement("meta");
+      ogUrl.setAttribute("property", "og:url");
+      document.head.appendChild(ogUrl);
+    }
+    ogUrl.setAttribute("content", canonicalUrl);
+
+    // Twitter Card tags
+    let twitterCard = document.querySelector('meta[name="twitter:card"]');
+    if (!twitterCard) {
+      twitterCard = document.createElement("meta");
+      twitterCard.setAttribute("name", "twitter:card");
+      document.head.appendChild(twitterCard);
+    }
+    twitterCard.setAttribute("content", "summary_large_image");
+
+    let twitterTitle = document.querySelector('meta[name="twitter:title"]');
+    if (!twitterTitle) {
+      twitterTitle = document.createElement("meta");
+      twitterTitle.setAttribute("name", "twitter:title");
+      document.head.appendChild(twitterTitle);
+    }
+    twitterTitle.setAttribute("content", `${title} | Tarcad Energy Services`);
+
+    let twitterDescription = document.querySelector('meta[name="twitter:description"]');
+    if (!twitterDescription) {
+      twitterDescription = document.createElement("meta");
+      twitterDescription.setAttribute("name", "twitter:description");
+      document.head.appendChild(twitterDescription);
+    }
+    twitterDescription.setAttribute("content", description);
+
+    let twitterImage = document.querySelector('meta[name="twitter:image"]');
+    if (!twitterImage) {
+      twitterImage = document.createElement("meta");
+      twitterImage.setAttribute("name", "twitter:image");
+      document.head.appendChild(twitterImage);
+    }
+    twitterImage.setAttribute("content", `https://www.tarcadenergy.com${ogImage}`);
+  }, [title, description, keywords, ogImage, ogType, canonicalUrl]);
 
   return null;
 };

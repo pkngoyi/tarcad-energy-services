@@ -61,8 +61,8 @@ const Technology = () => {
   return (
     <div className="min-h-screen pt-24">
       <SEO 
-        title="Technology & Innovation"
-        description="Automation, high-temp MWD, and rig health analytics that cut cycle time and increase ROP — transition-ready for geothermal."
+        title="Technology | Advanced Drilling Innovations"
+        description="Discover the cutting-edge technologies driving Tarcad Energy's drilling precision — including real-time analytics, automation, and high-performance downhole tools."
         keywords="drilling automation, rig automation, high temperature MWD, drilling analytics, rig health monitoring, predictive maintenance, drilling optimization"
       />
       {/* Hero */}
