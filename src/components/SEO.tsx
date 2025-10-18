@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import { usePageTracking } from "@/hooks/useAnalytics";
 
 interface SEOProps {
   title: string;
@@ -14,6 +15,9 @@ interface SEOProps {
 const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType = "website", breadcrumbs, faqSchema }: SEOProps) => {
   const location = useLocation();
   const canonicalUrl = `https://tarcadenergy.com${location.pathname}`;
+  
+  // Track page view with GA4
+  usePageTracking(title, description, canonicalUrl);
   
   useEffect(() => {
     // Update title
@@ -131,6 +135,37 @@ const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType =
     }
     
     const structuredData: any[] = [
+      // WebPage schema for Google Discover optimization
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": `${title} | Tarcad Energy Services`,
+        "description": description,
+        "url": canonicalUrl,
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": canonicalUrl
+        },
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://tarcadenergy.com/#website"
+        },
+        "about": {
+          "@type": "Organization",
+          "name": "Tarcad Energy Services"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": `https://tarcadenergy.com${ogImage}`,
+          "width": 1200,
+          "height": 628
+        },
+        "inLanguage": "en-US",
+        "potentialAction": {
+          "@type": "ReadAction",
+          "target": [canonicalUrl]
+        }
+      },
       {
         "@context": "https://schema.org",
         "@type": "Organization",
@@ -195,16 +230,31 @@ const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType =
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "Tarcad Energy Services",
+        "@id": "https://tarcadenergy.com/#website",
         "url": "https://tarcadenergy.com",
         "description": "Advanced drilling services powered by automation, analytics, and HSE — delivering faster wells with lower risk. Oil & gas and geothermal.",
         "publisher": {
           "@type": "Organization",
+          "@id": "https://tarcadenergy.com/#organization",
           "name": "Tarcad Energy Services",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://tarcadenergy.com/og-image.jpg"
+            "url": "https://tarcadenergy.com/og-image.jpg",
+            "width": 1200,
+            "height": 628
           }
-        }
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://tarcadenergy.com/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/tarcad"
+        ]
       }
     ];
 

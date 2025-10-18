@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
+import { trackFormSubmission } from "@/lib/analytics";
 import SEO from "@/components/SEO";
 
 const Contact = () => {
@@ -19,6 +20,10 @@ const Contact = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    
+    // Track form submission with GA4
+    trackFormSubmission('Contact Form', 'contact-form', true);
+    
     toast({
       title: "Message Sent",
       description: "Thank you for contacting Tarcad. We'll be in touch soon.",
