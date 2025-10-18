@@ -73,12 +73,40 @@ const Services = () => {
     }
   ];
 
+  const faqData = [
+    {
+      question: "What drilling services does Tarcad Energy provide?",
+      answer: "Tarcad Energy provides comprehensive drilling services including contract drilling, directional drilling with MWD/LWD, managed pressure drilling (MPD), well services and completions, rig automation and robotics, and data systems and analytics for both oil & gas and geothermal projects."
+    },
+    {
+      question: "Do you offer geothermal drilling services?",
+      answer: "Yes, our proven oil & gas drilling technology is fully capable for geothermal applications. We provide high-temperature MWD/LWD, directional drilling, and managed pressure drilling services for geothermal energy projects worldwide."
+    },
+    {
+      question: "What is Managed Pressure Drilling (MPD)?",
+      answer: "Managed Pressure Drilling (MPD) uses advanced well control techniques and automated pressure management systems to safely drill wells with narrow mud weight windows and challenging pressure environments, reducing non-productive time and improving wellbore stability."
+    },
+    {
+      question: "How does rig automation improve drilling operations?",
+      answer: "Our rig automation and robotics systems reduce human error, increase operational consistency, enable remote operations capability, and improve safety by minimizing personnel risk exposure through automated pipe handling and robotic drilling control systems."
+    },
+    {
+      question: "Where does Tarcad Energy operate?",
+      answer: "Tarcad Energy operates globally through direct operations and strategic regional partnerships, delivering drilling services across Canada and international markets with flexible engagement models tailored to local requirements."
+    }
+  ];
+
   return (
     <div className="min-h-screen">
       <SEO 
         title="Drilling Services | Oil & Gas and Geothermal Solutions"
         description="Explore our full range of drilling and directional services for oil & gas and geothermal wells — engineered for precision and safety."
         keywords="contract drilling, directional drilling, MWD, LWD, geothermal drilling, drilling contractors"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "Services", url: "/services" }
+        ]}
+        faqSchema={faqData}
       />
       {/* Hero Banner */}
       <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden">

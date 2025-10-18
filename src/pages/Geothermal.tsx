@@ -2,12 +2,40 @@ import { Thermometer, TrendingUp, Zap, Target } from "lucide-react";
 import SEO from "@/components/SEO";
 
 const Geothermal = () => {
+  const faqData = [
+    {
+      question: "Can oil & gas drilling technology be used for geothermal energy?",
+      answer: "Yes, oil & gas drilling technology is directly applicable to geothermal energy. Geothermal wells require the same precision directional drilling, high-temperature equipment, and automation capabilities proven in HPHT oil and gas operations."
+    },
+    {
+      question: "What temperatures can your geothermal drilling equipment handle?",
+      answer: "Our high-temperature MWD and LWD tools are rated for 150-200°C and higher, making them suitable for both conventional geothermal and Enhanced Geothermal Systems (EGS) applications with real-time formation evaluation capabilities."
+    },
+    {
+      question: "What is Enhanced Geothermal Systems (EGS)?",
+      answer: "Enhanced Geothermal Systems (EGS) create geothermal reservoirs in hot dry rock through hydraulic fracturing and multi-lateral wells — techniques proven in unconventional oil and gas that we apply to geothermal energy development."
+    },
+    {
+      question: "How does geothermal drilling reduce costs compared to traditional methods?",
+      answer: "By applying oil & gas efficiency techniques including faster rate of penetration (ROP), reduced non-productive time (NPT), real-time analytics, and automated drilling systems, we significantly lower the cost per geothermal megawatt installed."
+    },
+    {
+      question: "Do you provide complete geothermal well services?",
+      answer: "Yes, we offer turnkey geothermal drilling services including high-temperature directional drilling, real-time analytics and optimization, rig health monitoring, predictive maintenance, and full well construction from surface to total depth."
+    }
+  ];
+
   return (
     <div className="min-h-screen pt-24">
       <SEO 
         title="Geothermal Drilling | Clean Energy from the Earth"
         description="Bringing decades of oil & gas drilling experience to renewable energy. Tarcad Energy provides turnkey geothermal well services for sustainable power generation."
         keywords="geothermal drilling, geothermal energy, EGS, enhanced geothermal systems, high temperature drilling, geothermal wells, renewable energy drilling"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "Geothermal", url: "/geothermal" }
+        ]}
+        faqSchema={faqData}
       />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">

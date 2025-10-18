@@ -7,11 +7,13 @@ interface SEOProps {
   keywords?: string;
   ogImage?: string;
   ogType?: string;
+  breadcrumbs?: Array<{ name: string; url: string }>;
+  faqSchema?: Array<{ question: string; answer: string }>;
 }
 
-const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType = "website" }: SEOProps) => {
+const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType = "website", breadcrumbs, faqSchema }: SEOProps) => {
   const location = useLocation();
-  const canonicalUrl = `https://www.tarcadenergy.com${location.pathname}`;
+  const canonicalUrl = `https://tarcadenergy.com${location.pathname}`;
   
   useEffect(() => {
     // Update title
@@ -69,7 +71,7 @@ const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType =
       ogImageTag.setAttribute("property", "og:image");
       document.head.appendChild(ogImageTag);
     }
-    ogImageTag.setAttribute("content", `https://www.tarcadenergy.com${ogImage}`);
+    ogImageTag.setAttribute("content", `https://tarcadenergy.com${ogImage}`);
 
     let ogTypeTag = document.querySelector('meta[property="og:type"]');
     if (!ogTypeTag) {
@@ -118,7 +120,7 @@ const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType =
       twitterImage.setAttribute("name", "twitter:image");
       document.head.appendChild(twitterImage);
     }
-    twitterImage.setAttribute("content", `https://www.tarcadenergy.com${ogImage}`);
+    twitterImage.setAttribute("content", `https://tarcadenergy.com${ogImage}`);
 
     // JSON-LD Structured Data - Organization and LocalBusiness schemas
     let jsonLdScript = document.querySelector('script[type="application/ld+json"]');
@@ -128,13 +130,13 @@ const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType =
       document.head.appendChild(jsonLdScript);
     }
     
-    const structuredData = [
+    const structuredData: any[] = [
       {
         "@context": "https://schema.org",
         "@type": "Organization",
         "name": "Tarcad Energy Services",
-        "url": "https://www.tarcadenergy.com",
-        "logo": "https://www.tarcadenergy.com/og-image.jpg",
+        "url": "https://tarcadenergy.com",
+        "logo": "https://tarcadenergy.com/og-image.jpg",
         "description": "Tarcad Energy Services is a Canadian-based drilling technology company delivering precision, performance, and geothermal-ready capabilities for oil & gas operations.",
         "foundingDate": "2024",
         "address": {
@@ -161,8 +163,8 @@ const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType =
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": "Tarcad Energy Services",
-        "image": "https://www.tarcadenergy.com/og-image.jpg",
-        "url": "https://www.tarcadenergy.com",
+        "image": "https://tarcadenergy.com/og-image.jpg",
+        "url": "https://tarcadenergy.com",
         "telephone": "+1-587-645-1166",
         "email": "info@tarcadenergy.com",
         "priceRange": "$$$",
@@ -188,11 +190,56 @@ const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType =
         "sameAs": [
           "https://www.linkedin.com/company/tarcad"
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Tarcad Energy Services",
+        "url": "https://tarcadenergy.com",
+        "description": "Advanced drilling services powered by automation, analytics, and HSE — delivering faster wells with lower risk. Oil & gas and geothermal.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tarcad Energy Services",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://tarcadenergy.com/og-image.jpg"
+          }
+        }
       }
     ];
+
+    // Add breadcrumb schema if provided
+    if (breadcrumbs && breadcrumbs.length > 0) {
+      structuredData.push({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": breadcrumbs.map((crumb, index) => ({
+          "@type": "ListItem",
+          "position": index + 1,
+          "name": crumb.name,
+          "item": `https://tarcadenergy.com${crumb.url}`
+        }))
+      });
+    }
+
+    // Add FAQ schema if provided
+    if (faqSchema && faqSchema.length > 0) {
+      structuredData.push({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": faqSchema.map(faq => ({
+          "@type": "Question",
+          "name": faq.question,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": faq.answer
+          }
+        }))
+      });
+    }
     
     jsonLdScript.textContent = JSON.stringify(structuredData);
-  }, [title, description, keywords, ogImage, ogType, canonicalUrl]);
+  }, [title, description, keywords, ogImage, ogType, canonicalUrl, breadcrumbs, faqSchema]);
 
   return null;
 };

@@ -9,6 +9,9 @@ const Home = () => {
         title="Precision, Power & Performance in Every Well" 
         description="Advanced drilling for oil & gas — and transition-ready geothermal capabilities. We deliver precision, power, and performance with next-generation rig technology." 
         keywords="drilling services, oil and gas, geothermal energy, directional drilling, MWD, LWD, rig technology, Canada"
+        breadcrumbs={[
+          { name: "Home", url: "/" }
+        ]}
       />
       <HeroVideo title="Delivering Precision, Power, and Performance in Every Well" subtitle="Advanced drilling for oil & gas — and transition-ready capabilities for geothermal energy" />
 

@@ -7,6 +7,10 @@ const About = () => {
         title="About Us" 
         description="Learn about Tarcad Energy Services — a Canadian-based drilling technology company dedicated to safer, smarter, and more efficient oil & gas and geothermal drilling solutions." 
         keywords="Tarcad Energy, drilling company, geothermal, oil and gas, Canada"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "About", url: "/about" }
+        ]}
       />
       {/* Hero Banner Section */}
       <section className="relative h-[70vh] min-h-[500px] flex items-center justify-center overflow-hidden">

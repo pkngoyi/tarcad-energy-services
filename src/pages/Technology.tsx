@@ -64,6 +64,10 @@ const Technology = () => {
         title="Technology | Advanced Drilling Innovations"
         description="Discover the cutting-edge technologies driving Tarcad Energy's drilling precision — including real-time analytics, automation, and high-performance downhole tools."
         keywords="drilling automation, rig automation, high temperature MWD, drilling analytics, rig health monitoring, predictive maintenance, drilling optimization"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "Technology", url: "/technology" }
+        ]}
       />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">

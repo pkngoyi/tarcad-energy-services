@@ -46,6 +46,10 @@ const Contact = () => {
         title="Contact Us"
         description="Get in touch with Tarcad Energy Services for project inquiries, partnerships, or service quotes. Based in Calgary, serving clients globally."
         keywords="contact Tarcad, drilling services contact, Calgary drilling company, oil and gas contact, geothermal drilling inquiry"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "Contact", url: "/contact" }
+        ]}
       />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">

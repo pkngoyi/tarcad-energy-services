@@ -8,6 +8,10 @@ const Partnerships = () => {
         title="Partnerships & Regional Models"
         description="Flexible collaboration models: direct operations, regional partnerships, and joint ventures for local value creation in drilling services."
         keywords="drilling partnerships, joint ventures, regional drilling operations, technology partnerships, local content drilling, collaboration models"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "Partnerships", url: "/partnerships" }
+        ]}
       />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">

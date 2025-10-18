@@ -12,6 +12,10 @@ const SafetyESG = () => {
         title="Safety & ESG | Committed to Responsible Operations"
         description="Our Safety and ESG commitment ensures environmental responsibility, workplace safety, and social accountability across every project."
         keywords="HSE management, drilling safety, environmental stewardship, ESG reporting, emissions management, safety culture, competency training"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "Safety & ESG", url: "/safety-esg" }
+        ]}
       />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">

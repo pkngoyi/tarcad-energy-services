@@ -41,6 +41,10 @@ const Careers = () => {
         title="Careers"
         description="Join Tarcad Energy Services. Careers in drilling operations, directional drilling, HSE, field services, data analytics, and drilling automation."
         keywords="drilling careers, oil and gas jobs, directional drilling jobs, HSE careers, drilling technology jobs, Calgary energy jobs, field operations careers"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "Careers", url: "/careers" }
+        ]}
       />
       {/* Hero */}
       <section className="py-20 bg-gradient-hero">

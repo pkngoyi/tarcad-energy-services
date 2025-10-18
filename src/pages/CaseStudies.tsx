@@ -88,6 +88,10 @@ const CaseStudies = () => {
         title="Case Studies | Proven Drilling Performance"
         description="View success stories that demonstrate Tarcad Energy's precision, power, and innovation in drilling and geothermal projects worldwide."
         keywords="drilling case studies, HPHT drilling, horizontal drilling, MPD case studies, rig efficiency, drilling performance, oil and gas case studies"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "Case Studies", url: "/case-studies" }
+        ]}
       />
       {/* Hero */}
       <section className="relative py-20 overflow-hidden">
