@@ -169,10 +169,19 @@ const SEO = ({ title, description, keywords, ogImage = "/og-image.jpg", ogType =
       {
         "@context": "https://schema.org",
         "@type": "Organization",
-        "name": "Tarcad Energy Services",
-        "url": "https://tarcadenergy.com",
+        "name": "Tarcad Energy Services Inc.",
+        "url": "https://tarcadenergy.com/",
         "logo": "https://tarcadenergy.com/og-image.jpg",
-        "description": "Tarcad Energy Services is a Canadian-based drilling technology company delivering precision, performance, and geothermal-ready capabilities for oil & gas operations.",
+        "description": "Canadian-based drilling technology company providing contract drilling, directional drilling with MWD/LWD, managed pressure drilling and geothermal drilling capabilities.",
+        "email": "info@tarcadenergy.com",
+        "knowsAbout": [
+          "Contract drilling",
+          "Directional drilling",
+          "MWD/LWD",
+          "Managed pressure drilling",
+          "Geothermal drilling",
+          "HPHT drilling"
+        ],
         "foundingDate": "2024",
         "address": {
           "@type": "PostalAddress",

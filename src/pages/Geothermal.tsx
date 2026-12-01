@@ -4,24 +4,20 @@ import SEO from "@/components/SEO";
 const Geothermal = () => {
   const faqData = [
     {
-      question: "Can oil & gas drilling technology be used for geothermal energy?",
-      answer: "Yes, oil & gas drilling technology is directly applicable to geothermal energy. Geothermal wells require the same precision directional drilling, high-temperature equipment, and automation capabilities proven in HPHT oil and gas operations."
+      question: "Does Tarcad offer geothermal drilling support?",
+      answer: "Tarcad applies oil and gas directional drilling and high-temperature MWD/LWD technology to geothermal development, where wells commonly run at 150 to 200 degrees Celsius or higher."
     },
     {
-      question: "What temperatures can your geothermal drilling equipment handle?",
-      answer: "Our high-temperature MWD and LWD tools are rated for 150-200°C and higher, making them suitable for both conventional geothermal and Enhanced Geothermal Systems (EGS) applications with real-time formation evaluation capabilities."
+      question: "What drilling services does Tarcad provide?",
+      answer: "Tarcad provides contract drilling with land and offshore rig capabilities, directional drilling with MWD/LWD, managed pressure drilling, and integrated geosteering services."
     },
     {
-      question: "What is Enhanced Geothermal Systems (EGS)?",
-      answer: "Enhanced Geothermal Systems (EGS) create geothermal reservoirs in hot dry rock through hydraulic fracturing and multi-lateral wells — techniques proven in unconventional oil and gas that we apply to geothermal energy development."
+      question: "Where is Tarcad based?",
+      answer: "Tarcad Energy Services Inc. is a Canadian drilling technology company headquartered in Lethbridge, Alberta."
     },
     {
-      question: "How does geothermal drilling reduce costs compared to traditional methods?",
-      answer: "By applying oil & gas efficiency techniques including faster rate of penetration (ROP), reduced non-productive time (NPT), real-time analytics, and automated drilling systems, we significantly lower the cost per geothermal megawatt installed."
-    },
-    {
-      question: "Do you provide complete geothermal well services?",
-      answer: "Yes, we offer turnkey geothermal drilling services including high-temperature directional drilling, real-time analytics and optimization, rig health monitoring, predictive maintenance, and full well construction from surface to total depth."
+      question: "How does Tarcad operate internationally?",
+      answer: "Tarcad operates directly or through regional partnerships."
     }
   ];
 
@@ -157,6 +153,24 @@ const Geothermal = () => {
                 in unconventional oil and gas.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <h2 className="font-heading text-4xl font-bold text-center mb-12">
+            Frequently Asked Questions
+          </h2>
+          <div className="max-w-4xl mx-auto space-y-6">
+            {faqData.map(({ question, answer }) => (
+              <div key={question} className="card-industrial p-8">
+                <h3 className="font-heading text-2xl font-bold mb-4 text-accent">
+                  {question}
+                </h3>
+                <p className="text-muted-foreground">{answer}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

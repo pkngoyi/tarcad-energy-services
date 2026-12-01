@@ -22,7 +22,7 @@ const Home = () => {
             <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-8 animate-fade-in-up">
               Advanced Drilling Technology
             </h2>
-            <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed animate-fade-in">Tarcad Energy Services Inc. is a Canadian-based drilling technology company delivering advanced, automated, and data-driven drilling solutions worldwide. We operate directly or via regional partnerships to deliver precision well construction with unmatched safety and efficiency.</p>
+            <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed animate-fade-in">Tarcad Energy Services Inc. is a Canadian-based drilling technology company headquartered in Lethbridge, Alberta. It delivers automated, data-driven drilling and well construction for oil and gas, and high-temperature drilling capabilities for geothermal projects. Tarcad operates directly or through regional partnerships.</p>
           </div>
         </div>
       </section>
