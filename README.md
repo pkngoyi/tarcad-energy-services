@@ -1,73 +1,126 @@
-# Welcome to your Lovable project
+# tarcad-energy-services
 
-## Project info
+Overview:
+Build a modern, corporate/technical website for Tarcad Energy Services, a Canadian-based drilling technology company. Tarcad delivers advanced, automated, data-driven well delivery for oil & gas and is transition-ready for geothermal. Use a dark industrial theme with Deep Energy Blue and High-Vis Yellow accents.
 
-**URL**: https://lovable.dev/projects/8f0faaa6-b14e-4881-b8e9-130130bfc7c9
+Design & Brand
 
-## How can I edit this code?
+Colors:
 
-There are several ways of editing your application.
+Deep Energy Blue #003B5C, High-Vis Yellow #FFD447, Graphite #2C2C2E, White Smoke #F5F7FA
 
-**Use Lovable**
+Logo: hexagon with stylized drill spiral (use attached logo.svg; if missing, create a simple geometric mark matching palette).
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/8f0faaa6-b14e-4881-b8e9-130130bfc7c9) and start prompting.
+Typography: Inter (headings), Roboto (body).
 
-Changes made via Lovable will be committed automatically to this repo.
+Style inspo: Nabors, Precision Drilling, Ensign Energy, Baker Hughes.
 
-**Use your preferred IDE**
+Motion: smooth, subtle transitions; professional, not flashy.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Hero
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Cinematic video hero (Discovery-style).
 
-Follow these steps:
+Tagline: “Delivering Precision, Power, and Performance in Every Well.”
+
+Subline: Advanced drilling for oil & gas — and transition-ready capabilities for geothermal energy.
+
+CTA buttons: “Request a Quote”, “See our Technology”.
+
+Video: expect hero.webm / hero.mp4 in /public. If not present, use a poster image and placeholder gradient.
+
+Pages (10–12)
+
+Home – Hero, KPI cards (–25% Cycle Time, +18% ROP, 0 Goal Incidents), 3 reasons section.
+
+About – Global drilling technology company (Calgary HQ). Operates directly or via regional partnerships; Nigeria uses a JV model for local value creation (context only).
+
+Services – Contract Drilling; Directional + MWD/LWD; MPD; Well Services & Completions; Rig Automation & Data Systems.
+
+Geothermal – New page: apply oil & gas precision to geothermal; high-temp MWD (150–200°C), analytics, rig health, EGS readiness, repurposed rigs.
+
+Technology & Innovation – Automation & robotics; real-time data & optimization; high-temp MWD; rig health monitoring; “Transition-Ready” callout.
+
+Safety & ESG – HSE management, competency, environment, emissions awareness; learning loops and transparent reporting.
+
+Case Studies – Capability-based, anonymized examples: HPHT optimization; horizontal efficiency (+~20% time savings); MPD in narrow windows; rig health program.
+
+Partnerships & Regional Models – Direct or structured collaborations; JV in select markets; assurance focus (contract clarity, mobilization discipline, governance).
+
+Careers – Talent development; roles (rig crews, DD engineers, HSE, field techs, data/automation).
+
+Contact – Form (Name, Company, Email, Region, Project Type: Oil & Gas / Geothermal / Partnership); Email: info@tarcadenergy.com
+; HQ: Calgary, Alberta, Canada.
+
+Brand Guide (optional) – Palette swatches + logo usage.
+
+Copy to use (public, non-confidential)
+
+Home positioning: “Tarcad Energy Services is a Canadian-based drilling technology company delivering advanced, automated, and data-driven drilling solutions worldwide.”
+
+Services one-liners and Technology pillars as above.
+
+Geothermal: “Applying oil & gas drilling precision to geothermal development.” (Include bullets from the Geothermal section.)
+
+Tech Stack
+
+Next.js + Tailwind CSS, Vercel-ready.
+
+Include vercel.json.
+
+Components: Header, Footer, Section, KPI Cards, HeroVideo.
+
+Dark theme with accessible contrast.
+
+SEO: titles + meta per page (see below).
+
+Assets (include these or placeholders)
+
+/public/logo.svg (use provided; else generate a simple vector).
+
+/public/hero.webm and /public/hero.mp4 (looped 8–10s; muted; autoplay; playsInline).
+
+/public/hero-poster.svg fallback.
+
+Optional gallery images in /public/gallery/* for Technology or Services cards (use tasteful drilling rig imagery; no people).
+
+SEO snippets
+
+Home: “Advanced drilling services powered by automation, analytics, and HSE — delivering faster wells with lower risk. Oil & gas and geothermal.”
+
+Technology: “Automation, high-temp MWD, and rig health analytics that cut cycle time and increase ROP — transition-ready for geothermal.”
+
+Geothermal: “Oil & gas drilling precision applied to geothermal — high-temperature tools, analytics, and safe, cost-efficient well delivery.”
+
+Deliverables
+
+Responsive multi-page site, fully styled, with hero video integration.
+
+All pages populated with the above copy.
+
+Vercel deploy config + README instructions.
+
+Provide a static HTML preview file.
+
+This project was built with [Lovable](https://lovable.dev).
+
+**Live app**: https://tarcad-energy-services.lovable.app
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/8f0faaa6-b14e-4881-b8e9-130130bfc7c9).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/8f0faaa6-b14e-4881-b8e9-130130bfc7c9) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
